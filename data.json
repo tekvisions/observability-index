@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T18:59:58.718059+00:00",
- "count": 166,
+ "generated_at": "2026-11-29T19:26:15.572351+00:00",
+ "count": 164,
  "categories": [
   {
    "name": "Agent Observability",
@@ -12,7 +12,7 @@
   },
   {
    "name": "LLMOps Platforms",
-   "count": 26
+   "count": 25
   },
   {
    "name": "Tracing & Spans",
@@ -20,7 +20,7 @@
   },
   {
    "name": "Online Evaluation",
-   "count": 16
+   "count": 15
   },
   {
    "name": "Drift & ML Monitoring",
@@ -35,12 +35,12 @@
    "url": "https://github.com/langfuse/langfuse",
    "owner": "langfuse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134601687?v=4",
-   "stars": 37951,
-   "forks": 4335,
-   "open_issues": 1252,
+   "stars": 37978,
+   "forks": 4343,
+   "open_issues": 1257,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-28T15:34:01Z",
+   "pushed_at": "2026-11-29T19:01:29Z",
    "created_at": "2023-05-18T17:47:09Z",
    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
    "topics": [
@@ -76,12 +76,12 @@
    "url": "https://github.com/comet-ml/opik",
    "owner": "comet-ml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 23521,
-   "forks": 1984,
-   "open_issues": 230,
+   "stars": 23527,
+   "forks": 1986,
+   "open_issues": 240,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T14:18:05Z",
+   "pushed_at": "2026-11-29T16:07:03Z",
    "created_at": "2023-05-10T12:57:13Z",
    "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
    "topics": [
@@ -108,9 +108,9 @@
    "url": "https://github.com/rocketride-org/rocketride-server",
    "owner": "rocketride-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/258325502?v=4",
-   "stars": 19965,
-   "forks": 8641,
-   "open_issues": 614,
+   "stars": 19954,
+   "forks": 8637,
+   "open_issues": 617,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-27T19:57:47Z",
@@ -149,12 +149,12 @@
    "url": "https://github.com/Arize-ai/phoenix",
    "owner": "Arize-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
-   "stars": 12468,
+   "stars": 12480,
    "forks": 1346,
-   "open_issues": 1313,
+   "open_issues": 1317,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-28T12:09:13Z",
+   "pushed_at": "2026-11-29T12:09:13Z",
    "created_at": "2022-11-09T23:44:35Z",
    "description": "AI Observability & Evaluation",
    "topics": [
@@ -186,12 +186,12 @@
    "url": "https://github.com/MakazhanAlpamys/Soup",
    "owner": "MakazhanAlpamys",
    "owner_avatar": "https://avatars.githubusercontent.com/u/188336071?v=4",
-   "stars": 10898,
-   "forks": 1810,
+   "stars": 10945,
+   "forks": 1812,
    "open_issues": 325,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T16:33:11Z",
+   "pushed_at": "2026-11-29T19:23:28Z",
    "created_at": "2026-02-20T11:05:01Z",
    "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
    "topics": [
@@ -227,12 +227,12 @@
    "url": "https://github.com/FailproofAI/failproofai",
    "owner": "FailproofAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/206499013?v=4",
-   "stars": 10379,
+   "stars": 10443,
    "forks": 582,
-   "open_issues": 78,
+   "open_issues": 76,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-27T20:43:30Z",
+   "pushed_at": "2026-11-29T18:45:32Z",
    "created_at": "2026-04-06T01:56:39Z",
    "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.",
    "topics": [
@@ -268,12 +268,12 @@
    "url": "https://github.com/alexeyw/lot-map",
    "owner": "alexeyw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1450804?v=4",
-   "stars": 1200,
+   "stars": 1215,
    "forks": 124,
    "open_issues": 2,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-11-22T21:02:21Z",
+   "pushed_at": "2026-11-29T02:32:33Z",
    "created_at": "2026-11-09T19:13:52Z",
    "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
    "topics": [
@@ -288,7 +288,7 @@
     "visualization"
    ],
    "category": "Agent Observability",
-   "momentum": 78,
+   "momentum": 79,
    "rank": 7
   },
   {
@@ -299,7 +299,7 @@
    "owner": "traceloop",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125419530?v=4",
    "stars": 7559,
-   "forks": 1203,
+   "forks": 1204,
    "open_issues": 887,
    "language": "Python",
    "license": "Apache-2.0",
@@ -363,7 +363,7 @@
     "typescript"
    ],
    "category": "Agent Observability",
-   "momentum": 77,
+   "momentum": 76,
    "rank": 9
   },
   {
@@ -373,9 +373,9 @@
    "url": "https://github.com/Helicone/helicone",
    "owner": "Helicone",
    "owner_avatar": "https://avatars.githubusercontent.com/u/114524975?v=4",
-   "stars": 6294,
-   "forks": 709,
-   "open_issues": 196,
+   "stars": 6297,
+   "forks": 711,
+   "open_issues": 197,
    "language": "TypeScript",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-26T03:35:40Z",
@@ -413,12 +413,12 @@
    "url": "https://github.com/langwatch/langwatch",
    "owner": "langwatch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/146763322?v=4",
-   "stars": 5058,
+   "stars": 5059,
    "forks": 439,
-   "open_issues": 521,
+   "open_issues": 532,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:49:38Z",
+   "pushed_at": "2026-11-29T17:25:53Z",
    "created_at": "2023-09-09T11:33:18Z",
    "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
    "topics": [
@@ -450,12 +450,12 @@
    "url": "https://github.com/Agenta-AI/agenta",
    "owner": "Agenta-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127993667?v=4",
-   "stars": 4948,
-   "forks": 729,
-   "open_issues": 328,
+   "stars": 4949,
+   "forks": 730,
+   "open_issues": 322,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-28T18:50:43Z",
+   "pushed_at": "2026-11-29T11:23:18Z",
    "created_at": "2023-04-26T09:54:28Z",
    "description": "Agenta is a workspace where you and your team build agents and automations.",
    "topics": [
@@ -485,6 +485,35 @@
    "rank": 12
   },
   {
+   "name": "latitude-llm",
+   "full_name": "latitude-dev/latitude-llm",
+   "slug": "latitude-dev-latitude-llm",
+   "url": "https://github.com/latitude-dev/latitude-llm",
+   "owner": "latitude-dev",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/98949449?v=4",
+   "stars": 4762,
+   "forks": 406,
+   "open_issues": 32,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-11-25T09:02:47Z",
+   "created_at": "2024-06-28T11:16:02Z",
+   "description": "Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.",
+   "topics": [
+    "agent-monitoring",
+    "agent-observability",
+    "ai-error-monitor",
+    "ai-monitoring",
+    "ai-observability",
+    "llm-error-tracing",
+    "llm-observability",
+    "llm-tools"
+   ],
+   "category": "Agent Observability",
+   "momentum": 74,
+   "rank": 13
+  },
+  {
    "name": "logfire",
    "full_name": "pydantic/logfire",
    "slug": "pydantic-logfire",
@@ -492,8 +521,8 @@
    "owner": "pydantic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
    "stars": 4574,
-   "forks": 390,
-   "open_issues": 263,
+   "forks": 391,
+   "open_issues": 266,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-27T20:20:53Z",
@@ -518,37 +547,46 @@
     "trace"
    ],
    "category": "Agent Observability",
-   "momentum": 75,
-   "rank": 13
+   "momentum": 74,
+   "rank": 14
   },
   {
-   "name": "latitude-llm",
-   "full_name": "latitude-dev/latitude-llm",
-   "slug": "latitude-dev-latitude-llm",
-   "url": "https://github.com/latitude-dev/latitude-llm",
-   "owner": "latitude-dev",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/98949449?v=4",
-   "stars": 4761,
-   "forks": 406,
-   "open_issues": 32,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-11-25T09:02:47Z",
-   "created_at": "2024-06-28T11:16:02Z",
-   "description": "Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.",
+   "name": "antigravity-usage-monitor",
+   "full_name": "yuhuan-dev/antigravity-usage-monitor",
+   "slug": "yuhuan-dev-antigravity-usage-monitor",
+   "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
+   "owner": "yuhuan-dev",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/355444809?v=4",
+   "stars": 749,
+   "forks": 64,
+   "open_issues": 8,
+   "language": "JavaScript",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-29T17:46:07Z",
+   "created_at": "2026-10-13T19:38:58Z",
+   "description": "Real-time Google Antigravity monitor for token usage, context windows, quotas, generation speed (TPS), TTFT and subagent analytics.",
    "topics": [
-    "agent-monitoring",
-    "agent-observability",
-    "ai-error-monitor",
-    "ai-monitoring",
-    "ai-observability",
-    "llm-error-tracing",
-    "llm-observability",
-    "llm-tools"
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-extension",
+    "antigravity-i18n",
+    "antigravity-ide",
+    "antigravity-plugin",
+    "antigravity-plugins",
+    "context-window",
+    "context-windows",
+    "gemini",
+    "google-antigravity",
+    "llm-monitoring",
+    "quota-monitor",
+    "quota-monitoring",
+    "token-usage",
+    "token-usage-analytics",
+    "token-usage-monitor"
    ],
    "category": "Agent Observability",
    "momentum": 74,
-   "rank": 14
+   "rank": 15
   },
   {
    "name": "trulens",
@@ -557,7 +595,7 @@
    "url": "https://github.com/truera/trulens",
    "owner": "truera",
    "owner_avatar": "https://avatars.githubusercontent.com/u/51224128?v=4",
-   "stars": 3704,
+   "stars": 3707,
    "forks": 417,
    "open_issues": 176,
    "language": "Python",
@@ -581,8 +619,8 @@
     "neural-networks"
    ],
    "category": "Agent Observability",
-   "momentum": 74,
-   "rank": 15
+   "momentum": 73,
+   "rank": 16
   },
   {
    "name": "lmnr",
@@ -591,7 +629,7 @@
    "url": "https://github.com/lmnr-ai/lmnr",
    "owner": "lmnr-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/161496104?v=4",
-   "stars": 3530,
+   "stars": 3533,
    "forks": 269,
    "open_issues": 189,
    "language": "TypeScript",
@@ -623,7 +661,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 73,
-   "rank": 16
+   "rank": 17
   },
   {
    "name": "claude-tap",
@@ -637,7 +675,7 @@
    "open_issues": 42,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-11-28T01:50:08Z",
+   "pushed_at": "2026-11-29T00:21:08Z",
    "created_at": "2026-02-15T12:51:26Z",
    "description": "Intercept and inspect Coding Agent API traffic from Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, Kimi/Kimi Code, Pi, and Hermes in a local trace viewer.",
    "topics": [
@@ -664,7 +702,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 73,
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "openlit",
@@ -673,39 +711,39 @@
    "url": "https://github.com/openlit/openlit",
    "owner": "openlit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/149867240?v=4",
-   "stars": 3108,
-   "forks": 501,
-   "open_issues": 212,
+   "stars": 3111,
+   "forks": 500,
+   "open_issues": 199,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:52:25Z",
+   "pushed_at": "2026-11-29T18:06:44Z",
    "created_at": "2024-01-23T17:40:59Z",
-   "description": "Same agent, Smaller bill. The tools and infrastructure to get more work from your AI. Fewer tokens. Less compute. Lower cost.",
+   "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
    "topics": [
     "agent-harness",
     "agent-harness-engineering",
+    "ai-agents",
     "ai-engineering",
     "ai-observability",
-    "amd-gpu",
     "claude-code",
-    "clickhouse",
     "codex",
     "coding-agent",
     "coding-agents",
     "cursor",
     "genai",
     "gpu-monitoring",
+    "llm-evaluation",
     "llm-observability",
     "llmops",
-    "nvidia-smi",
     "observability",
     "open-source",
-    "openai",
-    "opentelemetry"
+    "opentelemetry",
+    "prompt-management",
+    "tracing"
    ],
    "category": "Agent Observability",
    "momentum": 73,
-   "rank": 18
+   "rank": 19
   },
   {
    "name": "Tracely-ai",
@@ -741,44 +779,6 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 73,
-   "rank": 19
-  },
-  {
-   "name": "antigravity-usage-monitor",
-   "full_name": "yuhuan-dev/antigravity-usage-monitor",
-   "slug": "yuhuan-dev-antigravity-usage-monitor",
-   "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
-   "owner": "yuhuan-dev",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/355444809?v=4",
-   "stars": 683,
-   "forks": 60,
-   "open_issues": 4,
-   "language": "JavaScript",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-11-28T18:25:37Z",
-   "created_at": "2026-10-13T19:38:58Z",
-   "description": "Real-time Google Antigravity monitor for token usage, context windows, quotas, generation speed (TPS), TTFT and subagent analytics.",
-   "topics": [
-    "antigravity",
-    "antigravity-cli",
-    "antigravity-extension",
-    "antigravity-i18n",
-    "antigravity-ide",
-    "antigravity-plugin",
-    "antigravity-plugins",
-    "context-window",
-    "context-windows",
-    "gemini",
-    "google-antigravity",
-    "llm-monitoring",
-    "quota-monitor",
-    "quota-monitoring",
-    "token-usage",
-    "token-usage-analytics",
-    "token-usage-monitor"
-   ],
-   "category": "Agent Observability",
-   "momentum": 73,
    "rank": 20
   },
   {
@@ -788,12 +788,12 @@
    "url": "https://github.com/parseablehq/parseable",
    "owner": "parseablehq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/94332517?v=4",
-   "stars": 2587,
+   "stars": 2589,
    "forks": 185,
-   "open_issues": 26,
+   "open_issues": 25,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-11-28T09:20:33Z",
+   "pushed_at": "2026-11-29T01:35:24Z",
    "created_at": "2022-08-03T07:44:02Z",
    "description": "Parseable is an open source, unified infrastructure observability platform built in Rust on a data lake architecture. It tracks logs, metrics, traces, and events across apps, agents, and systems, reducing storage costs by up to 90% through columnar telemetry compression.",
    "topics": [
@@ -829,12 +829,12 @@
    "url": "https://github.com/future-agi/future-agi",
    "owner": "future-agi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
-   "stars": 2303,
-   "forks": 727,
-   "open_issues": 974,
+   "stars": 2306,
+   "forks": 728,
+   "open_issues": 1154,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:52:37Z",
+   "pushed_at": "2026-11-29T19:18:54Z",
    "created_at": "2026-04-23T14:11:31Z",
    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
    "topics": [
@@ -870,7 +870,7 @@
    "url": "https://github.com/ThinkWatchProject/ThinkWatch-Lite",
    "owner": "ThinkWatchProject",
    "owner_avatar": "https://avatars.githubusercontent.com/u/273144823?v=4",
-   "stars": 955,
+   "stars": 963,
    "forks": 8,
    "open_issues": 0,
    "language": "TypeScript",
@@ -952,7 +952,7 @@
    "url": "https://github.com/pezzolabs/pezzo",
    "owner": "pezzolabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/119122072?v=4",
-   "stars": 3289,
+   "stars": 3288,
    "forks": 279,
    "open_issues": 55,
    "language": "TypeScript",
@@ -983,7 +983,7 @@
     "typescript"
    ],
    "category": "Monitoring & Analytics",
-   "momentum": 70,
+   "momentum": 69,
    "rank": 25
   },
   {
@@ -993,12 +993,12 @@
    "url": "https://github.com/traceroot-ai/traceroot",
    "owner": "traceroot-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/217505287?v=4",
-   "stars": 1490,
-   "forks": 388,
-   "open_issues": 859,
+   "stars": 1499,
+   "forks": 392,
+   "open_issues": 872,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-28T17:21:38Z",
+   "pushed_at": "2026-11-29T16:33:52Z",
    "created_at": "2025-07-22T19:50:15Z",
    "description": "traceroot: the open-source platform that continuously improves your ai agents.",
    "topics": [
@@ -1022,12 +1022,12 @@
    "url": "https://github.com/jackulau/coding.sh",
    "owner": "jackulau",
    "owner_avatar": "https://avatars.githubusercontent.com/u/72348727?v=4",
-   "stars": 183,
-   "forks": 13,
-   "open_issues": 1,
+   "stars": 199,
+   "forks": 15,
+   "open_issues": 0,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-11-28T18:52:30Z",
+   "pushed_at": "2026-11-29T08:19:34Z",
    "created_at": "2026-11-07T02:57:14Z",
    "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
    "topics": [
@@ -1063,9 +1063,9 @@
    "url": "https://github.com/evidentlyai/evidently",
    "owner": "evidentlyai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/75031056?v=4",
-   "stars": 8088,
-   "forks": 984,
-   "open_issues": 378,
+   "stars": 8090,
+   "forks": 985,
+   "open_issues": 379,
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
    "pushed_at": "2026-09-29T08:32:43Z",
@@ -1090,6 +1090,39 @@
    "category": "Drift & ML Monitoring",
    "momentum": 67,
    "rank": 28
+  },
+  {
+   "name": "pandaprobe",
+   "full_name": "chirpz-ai/pandaprobe",
+   "slug": "chirpz-ai-pandaprobe",
+   "url": "https://github.com/chirpz-ai/pandaprobe",
+   "owner": "chirpz-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/211257412?v=4",
+   "stars": 1153,
+   "forks": 177,
+   "open_issues": 18,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-27T03:28:42Z",
+   "created_at": "2025-12-16T05:45:30Z",
+   "description": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more.",
+   "topics": [
+    "agent-engineering",
+    "agent-evaluation",
+    "agent-observability",
+    "agentic-ai",
+    "claude-agent-sdk",
+    "crewai",
+    "langgraph",
+    "monitoring",
+    "open-source",
+    "openai-agents-sdk",
+    "self-hosted",
+    "tracing"
+   ],
+   "category": "Agent Observability",
+   "momentum": 67,
+   "rank": 29
   },
   {
    "name": "judgeval",
@@ -1125,7 +1158,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 67,
-   "rank": 29
+   "rank": 30
   },
   {
    "name": "AIHelms",
@@ -1134,7 +1167,7 @@
    "url": "https://github.com/beizhu-1209/AIHelms",
    "owner": "beizhu-1209",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266707341?v=4",
-   "stars": 1042,
+   "stars": 1043,
    "forks": 109,
    "open_issues": 4,
    "language": "Python",
@@ -1166,40 +1199,46 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 67,
-   "rank": 30
+   "rank": 31
   },
   {
-   "name": "pandaprobe",
-   "full_name": "chirpz-ai/pandaprobe",
-   "slug": "chirpz-ai-pandaprobe",
-   "url": "https://github.com/chirpz-ai/pandaprobe",
-   "owner": "chirpz-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/211257412?v=4",
-   "stars": 1042,
-   "forks": 157,
-   "open_issues": 18,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-27T03:28:42Z",
-   "created_at": "2025-12-16T05:45:30Z",
-   "description": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more.",
+   "name": "ai-engineer-notebooks",
+   "full_name": "calmrocks/ai-engineer-notebooks",
+   "slug": "calmrocks-ai-engineer-notebooks",
+   "url": "https://github.com/calmrocks/ai-engineer-notebooks",
+   "owner": "calmrocks",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/154579257?v=4",
+   "stars": 764,
+   "forks": 79,
+   "open_issues": 1,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-11-28T21:46:24Z",
+   "created_at": "2026-08-11T23:17:17Z",
+   "description": "Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs, structured output, tool calling, RAG, evals-as-the-spine, agents (loop from scratch, tool design, guardrails, MCP, Skills), fine-tuning vs LoRA, prompt-injection/security, LLMOps, and customer craft. Runs on the free Groq API.",
    "topics": [
-    "agent-engineering",
-    "agent-evaluation",
-    "agent-observability",
-    "agentic-ai",
-    "claude-agent-sdk",
-    "crewai",
-    "langgraph",
-    "monitoring",
-    "open-source",
-    "openai-agents-sdk",
-    "self-hosted",
-    "tracing"
+    "agents",
+    "ai-engineer",
+    "ai-engineering",
+    "colab",
+    "evals",
+    "fine-tuning",
+    "forward-deployed-engineer",
+    "generative-ai",
+    "groq",
+    "jupyter-notebook",
+    "llm",
+    "llm-as-judge",
+    "llmops",
+    "lora",
+    "mcp",
+    "notebooks",
+    "prompt-engineering",
+    "rag"
    ],
-   "category": "Agent Observability",
+   "category": "Online Evaluation",
    "momentum": 67,
-   "rank": 31
+   "rank": 32
   },
   {
    "name": "agentplay",
@@ -1210,7 +1249,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/142467192?v=4",
    "stars": 376,
    "forks": 48,
-   "open_issues": 26,
+   "open_issues": 27,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-11T21:06:04Z",
@@ -1239,7 +1278,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 67,
-   "rank": 32
+   "rank": 33
   },
   {
    "name": "claude-flightdeck",
@@ -1248,8 +1287,8 @@
    "url": "https://github.com/scasella/claude-flightdeck",
    "owner": "scasella",
    "owner_avatar": "https://avatars.githubusercontent.com/u/11952600?v=4",
-   "stars": 357,
-   "forks": 56,
+   "stars": 356,
+   "forks": 57,
    "open_issues": 1,
    "language": "TypeScript",
    "license": "MIT",
@@ -1280,38 +1319,6 @@
    ],
    "category": "Agent Observability",
    "momentum": 67,
-   "rank": 33
-  },
-  {
-   "name": "interactive-ai-ml-tools",
-   "full_name": "Future-Proof-DS/interactive-ai-ml-tools",
-   "slug": "future-proof-ds-interactive-ai-ml-tools",
-   "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
-   "owner": "Future-Proof-DS",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/232044963?v=4",
-   "stars": 304,
-   "forks": 28,
-   "open_issues": 0,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-11-02T14:15:50Z",
-   "created_at": "2026-11-02T13:44:28Z",
-   "description": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map and AI evals.",
-   "topics": [
-    "agentic-ai",
-    "ai-agents",
-    "data-drift",
-    "data-science",
-    "interactive-learning",
-    "llm-evaluation",
-    "machine-learning",
-    "ml-system-design",
-    "mlops",
-    "model-monitoring",
-    "text-to-sql"
-   ],
-   "category": "Drift & ML Monitoring",
-   "momentum": 67,
    "rank": 34
   },
   {
@@ -1321,7 +1328,7 @@
    "url": "https://github.com/Jwuthri/Tracely-ai",
    "owner": "Jwuthri",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19627509?v=4",
-   "stars": 1120,
+   "stars": 1117,
    "forks": 97,
    "open_issues": 21,
    "language": "Python",
@@ -1361,7 +1368,7 @@
    "url": "https://github.com/sodiumsun/agenttrail",
    "owner": "sodiumsun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/216979453?v=4",
-   "stars": 1075,
+   "stars": 1077,
    "forks": 81,
    "open_issues": 7,
    "language": "JavaScript",
@@ -1403,7 +1410,7 @@
    "open_issues": 11,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-11-28T16:59:15Z",
+   "pushed_at": "2026-11-29T17:35:50Z",
    "created_at": "2026-04-02T15:29:52Z",
    "description": "Self-hosted AI API and MCP gateway for organizations: SSO and RBAC, per-user identity for MCP tool calls, PII redaction and tool-call guards, rate limits, budgets, cost accounting and audit logs.",
    "topics": [
@@ -1439,12 +1446,12 @@
    "url": "https://github.com/Abilityai/trinity",
    "owner": "Abilityai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130743226?v=4",
-   "stars": 815,
-   "forks": 163,
-   "open_issues": 729,
+   "stars": 817,
+   "forks": 164,
+   "open_issues": 731,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:40:20Z",
+   "pushed_at": "2026-11-29T19:24:57Z",
    "created_at": "2025-12-10T19:58:27Z",
    "description": "Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.",
    "topics": [
@@ -1480,12 +1487,12 @@
    "url": "https://github.com/eunomia-bpf/agentsight",
    "owner": "eunomia-bpf",
    "owner_avatar": "https://avatars.githubusercontent.com/u/111646515?v=4",
-   "stars": 807,
+   "stars": 809,
    "forks": 122,
    "open_issues": 44,
    "language": "C",
    "license": "MIT",
-   "pushed_at": "2026-11-28T11:04:56Z",
+   "pushed_at": "2026-11-29T04:51:56Z",
    "created_at": "2025-07-07T21:16:41Z",
    "description": "lightweight system-level observability for AI Agents",
    "topics": [
@@ -1494,40 +1501,69 @@
     "llm",
     "observability"
    ],
-   "category": "LLMOps Platforms",
+   "category": "Agent Observability",
    "momentum": 66,
    "rank": 39
   },
   {
-   "name": "overmind",
-   "full_name": "overmind-core/overmind",
-   "slug": "overmind-core-overmind",
-   "url": "https://github.com/overmind-core/overmind",
-   "owner": "overmind-core",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/208257599?v=4",
-   "stars": 794,
-   "forks": 78,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-11-27T17:18:09Z",
-   "created_at": "2026-03-27T14:59:56Z",
-   "description": "The platform for continuously improving AI agents.",
+   "name": "interactive-ai-ml-tools",
+   "full_name": "Future-Proof-DS/interactive-ai-ml-tools",
+   "slug": "future-proof-ds-interactive-ai-ml-tools",
+   "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
+   "owner": "Future-Proof-DS",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/232044963?v=4",
+   "stars": 304,
+   "forks": 28,
+   "open_issues": 0,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-11-02T14:15:50Z",
+   "created_at": "2026-11-02T13:44:28Z",
+   "description": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map and AI evals.",
    "topics": [
+    "agentic-ai",
     "ai-agents",
-    "evals",
-    "fine-tuning",
-    "llm",
+    "data-drift",
+    "data-science",
+    "interactive-learning",
     "llm-evaluation",
-    "llmops",
-    "lora",
-    "mcp",
-    "observability",
-    "python"
+    "machine-learning",
+    "ml-system-design",
+    "mlops",
+    "model-monitoring",
+    "text-to-sql"
    ],
-   "category": "Online Evaluation",
+   "category": "Drift & ML Monitoring",
    "momentum": 66,
    "rank": 40
+  },
+  {
+   "name": "moa",
+   "full_name": "Waikato/moa",
+   "slug": "waikato-moa",
+   "url": "https://github.com/Waikato/moa",
+   "owner": "Waikato",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8552356?v=4",
+   "stars": 671,
+   "forks": 372,
+   "open_issues": 44,
+   "language": "Java",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-11-26T22:23:45Z",
+   "created_at": "2014-05-02T05:44:33Z",
+   "description": "MOA is an open source framework for Big Data stream mining. It includes a collection of machine learning algorithms (classification, regression, clustering, outlier detection, concept drift detection and recommender systems) and tools for evaluation.",
+   "topics": [
+    "clustering",
+    "data-stream-mining",
+    "java",
+    "machine-learning",
+    "machine-learning-algorithms",
+    "moa",
+    "streaming-algorithms"
+   ],
+   "category": "Drift & ML Monitoring",
+   "momentum": 65,
+   "rank": 41
   },
   {
    "name": "uqlm",
@@ -1561,8 +1597,8 @@
     "uncertainty-quantification"
    ],
    "category": "Online Evaluation",
-   "momentum": 65,
-   "rank": 41
+   "momentum": 64,
+   "rank": 42
   },
   {
    "name": "opik-openclaw",
@@ -1571,7 +1607,7 @@
    "url": "https://github.com/comet-ml/opik-openclaw",
    "owner": "comet-ml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 723,
+   "stars": 722,
    "forks": 86,
    "open_issues": 15,
    "language": "TypeScript",
@@ -1591,35 +1627,7 @@
     "testing"
    ],
    "category": "Tracing & Spans",
-   "momentum": 65,
-   "rank": 42
-  },
-  {
-   "name": "moa",
-   "full_name": "Waikato/moa",
-   "slug": "waikato-moa",
-   "url": "https://github.com/Waikato/moa",
-   "owner": "Waikato",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8552356?v=4",
-   "stars": 671,
-   "forks": 372,
-   "open_issues": 44,
-   "language": "Java",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-11-26T22:23:45Z",
-   "created_at": "2014-05-02T05:44:33Z",
-   "description": "MOA is an open source framework for Big Data stream mining. It includes a collection of machine learning algorithms (classification, regression, clustering, outlier detection, concept drift detection and recommender systems) and tools for evaluation.",
-   "topics": [
-    "clustering",
-    "data-stream-mining",
-    "java",
-    "machine-learning",
-    "machine-learning-algorithms",
-    "moa",
-    "streaming-algorithms"
-   ],
-   "category": "Drift & ML Monitoring",
-   "momentum": 65,
+   "momentum": 64,
    "rank": 43
   },
   {
@@ -1629,7 +1637,7 @@
    "url": "https://github.com/data-infra/cube-studio",
    "owner": "data-infra",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20157705?v=4",
-   "stars": 2627,
+   "stars": 2629,
    "forks": 226,
    "open_issues": 30,
    "language": "Python",
@@ -1656,47 +1664,90 @@
     "workflow"
    ],
    "category": "LLMOps Platforms",
-   "momentum": 64,
+   "momentum": 63,
    "rank": 44
   },
   {
-   "name": "ai-engineer-notebooks",
-   "full_name": "calmrocks/ai-engineer-notebooks",
-   "slug": "calmrocks-ai-engineer-notebooks",
-   "url": "https://github.com/calmrocks/ai-engineer-notebooks",
-   "owner": "calmrocks",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/154579257?v=4",
-   "stars": 763,
-   "forks": 79,
-   "open_issues": 1,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-11-07T02:10:15Z",
-   "created_at": "2026-08-11T23:17:17Z",
-   "description": "Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs, structured output, tool calling, RAG, evals-as-the-spine, agents (loop from scratch, tool design, guardrails, MCP, Skills), fine-tuning vs LoRA, prompt-injection/security, LLMOps, and customer craft. Runs on the free Groq API.",
+   "name": "entroly",
+   "full_name": "juyterman1000/entroly",
+   "slug": "juyterman1000-entroly",
+   "url": "https://github.com/juyterman1000/entroly",
+   "owner": "juyterman1000",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/208309368?v=4",
+   "stars": 489,
+   "forks": 75,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-29T19:23:24Z",
+   "created_at": "2026-03-07T23:03:02Z",
+   "description": "Local-first AI efficiency layer for coding agents and LLM apps. Budget and recover context, verify outputs against source, and resume work across agents.",
    "topics": [
-    "agents",
-    "ai-engineer",
-    "ai-engineering",
-    "colab",
-    "evals",
-    "fine-tuning",
-    "forward-deployed-engineer",
-    "generative-ai",
-    "groq",
-    "jupyter-notebook",
+    "agent-memory",
+    "agent-skills",
+    "ai-agents",
+    "ai-coding-agents",
+    "claude-code",
+    "codex",
+    "context-compression",
+    "context-engineering",
+    "context-optimization",
+    "context-window",
+    "developer-tools",
+    "github-copilot",
+    "hallucination-detection",
+    "harness-engineering",
     "llm",
-    "llm-as-judge",
-    "llmops",
-    "lora",
+    "llm-observability",
+    "loop-engineering",
     "mcp",
-    "notebooks",
-    "prompt-engineering",
-    "rag"
+    "software-factory",
+    "token-optimization"
    ],
-   "category": "Online Evaluation",
+   "category": "Agent Observability",
    "momentum": 63,
    "rank": 45
+  },
+  {
+   "name": "clawmetry",
+   "full_name": "vivekchand/clawmetry",
+   "slug": "vivekchand-clawmetry",
+   "url": "https://github.com/vivekchand/clawmetry",
+   "owner": "vivekchand",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/987905?v=4",
+   "stars": 440,
+   "forks": 73,
+   "open_issues": 65,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-29T18:35:44Z",
+   "created_at": "2026-02-13T06:49:19Z",
+   "description": "Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot intent, telemetry and operator policies in scoped pilots for humanoids, robot dogs and drones.",
+   "topics": [
+    "agent-monitoring",
+    "ai-agent",
+    "ai-agents",
+    "aider",
+    "claude-code",
+    "clawmetry",
+    "codex",
+    "cost-tracking",
+    "cursor",
+    "developer-tools",
+    "gemini-cli",
+    "github-copilot",
+    "goose",
+    "llm",
+    "llm-observability",
+    "monitoring",
+    "observability",
+    "openclaw",
+    "opentelemetry",
+    "python"
+   ],
+   "category": "Agent Observability",
+   "momentum": 63,
+   "rank": 46
   },
   {
    "name": "watch-skill",
@@ -1705,7 +1756,7 @@
    "url": "https://github.com/oxbshw/watch-skill",
    "owner": "oxbshw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/212214682?v=4",
-   "stars": 622,
+   "stars": 628,
    "forks": 87,
    "open_issues": 12,
    "language": "Python",
@@ -1736,90 +1787,8 @@
     "video-understanding"
    ],
    "category": "Agent Observability",
-   "momentum": 63,
-   "rank": 46
-  },
-  {
-   "name": "entroly",
-   "full_name": "juyterman1000/entroly",
-   "slug": "juyterman1000-entroly",
-   "url": "https://github.com/juyterman1000/entroly",
-   "owner": "juyterman1000",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/208309368?v=4",
-   "stars": 489,
-   "forks": 75,
-   "open_issues": 4,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:29:59Z",
-   "created_at": "2026-03-07T23:03:02Z",
-   "description": "Local-first AI efficiency layer for coding agents and LLM apps. Budget and recover context, verify outputs against source, and resume work across agents.",
-   "topics": [
-    "agent-memory",
-    "agent-skills",
-    "ai-agents",
-    "ai-coding-agents",
-    "claude-code",
-    "codex",
-    "context-compression",
-    "context-engineering",
-    "context-optimization",
-    "context-window",
-    "developer-tools",
-    "github-copilot",
-    "hallucination-detection",
-    "harness-engineering",
-    "llm",
-    "llm-observability",
-    "loop-engineering",
-    "mcp",
-    "software-factory",
-    "token-optimization"
-   ],
-   "category": "Agent Observability",
-   "momentum": 63,
+   "momentum": 62,
    "rank": 47
-  },
-  {
-   "name": "clawmetry",
-   "full_name": "vivekchand/clawmetry",
-   "slug": "vivekchand-clawmetry",
-   "url": "https://github.com/vivekchand/clawmetry",
-   "owner": "vivekchand",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/987905?v=4",
-   "stars": 440,
-   "forks": 73,
-   "open_issues": 65,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-27T21:36:05Z",
-   "created_at": "2026-02-13T06:49:19Z",
-   "description": "Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot intent, telemetry and operator policies in scoped pilots for humanoids, robot dogs and drones.",
-   "topics": [
-    "agent-monitoring",
-    "ai-agent",
-    "ai-agents",
-    "aider",
-    "claude-code",
-    "clawmetry",
-    "codex",
-    "cost-tracking",
-    "cursor",
-    "developer-tools",
-    "gemini-cli",
-    "github-copilot",
-    "goose",
-    "llm",
-    "llm-observability",
-    "monitoring",
-    "observability",
-    "openclaw",
-    "opentelemetry",
-    "python"
-   ],
-   "category": "Agent Observability",
-   "momentum": 63,
-   "rank": 48
   },
   {
    "name": "OrcaReplay",
@@ -1828,8 +1797,8 @@
    "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
    "owner": "Continuum-AI-Corp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/273996259?v=4",
-   "stars": 1247,
-   "forks": 191,
+   "stars": 1251,
+   "forks": 190,
    "open_issues": 3,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -1855,7 +1824,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 61,
-   "rank": 49
+   "rank": 48
   },
   {
    "name": "clearml-server",
@@ -1890,7 +1859,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 61,
-   "rank": 50
+   "rank": 49
   },
   {
    "name": "tokentelemetry",
@@ -1899,7 +1868,7 @@
    "url": "https://github.com/VasiHemanth/tokentelemetry",
    "owner": "VasiHemanth",
    "owner_avatar": "https://avatars.githubusercontent.com/u/44475523?v=4",
-   "stars": 387,
+   "stars": 388,
    "forks": 67,
    "open_issues": 43,
    "language": "Python",
@@ -1929,7 +1898,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 61,
-   "rank": 51
+   "rank": 50
   },
   {
    "name": "clearml-agent",
@@ -1963,7 +1932,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 61,
-   "rank": 52
+   "rank": 51
   },
   {
    "name": "dotpals",
@@ -2000,7 +1969,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 61,
-   "rank": 53
+   "rank": 52
   },
   {
    "name": "loongsuite-pilot",
@@ -2040,7 +2009,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 60,
-   "rank": 54
+   "rank": 53
   },
   {
    "name": "ai-vision",
@@ -2049,12 +2018,12 @@
    "url": "https://github.com/antgroup/ai-vision",
    "owner": "antgroup",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37703784?v=4",
-   "stars": 24,
+   "stars": 25,
    "forks": 5,
-   "open_issues": 14,
+   "open_issues": 18,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T14:43:51Z",
+   "pushed_at": "2026-11-29T15:48:05Z",
    "created_at": "2026-11-13T06:01:02Z",
    "description": "Open-source, self-hosted observability and diagnostics for AI agents. Trace sessions, model usage, and memory with OpenTelemetry.",
    "topics": [
@@ -2081,7 +2050,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 60,
-   "rank": 55
+   "rank": 54
   },
   {
    "name": "opik-mcp",
@@ -2090,7 +2059,7 @@
    "url": "https://github.com/comet-ml/opik-mcp",
    "owner": "comet-ml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 226,
+   "stars": 227,
    "forks": 37,
    "open_issues": 10,
    "language": "Python",
@@ -2110,7 +2079,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 59,
-   "rank": 56
+   "rank": 55
   },
   {
    "name": "Rilldex-RL-Studio",
@@ -2145,7 +2114,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 59,
-   "rank": 57
+   "rank": 56
   },
   {
    "name": "ZizkaDB",
@@ -2159,7 +2128,7 @@
    "open_issues": 57,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-11-28T16:01:33Z",
+   "pushed_at": "2026-11-29T14:29:28Z",
    "created_at": "2026-05-10T01:21:37Z",
    "description": "Audit trail database for AI agents. Tamper-evident, checksum-backed decision logs with session replay and time-travel debugging to support EU AI Act Article 12 record-keeping. Drift detection, MCP, Python & TypeScript SDKs. Self-host or cloud.",
    "topics": [
@@ -2185,7 +2154,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 58,
-   "rank": 58
+   "rank": 57
   },
   {
    "name": "dsh-watcher",
@@ -2211,7 +2180,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 58,
-   "rank": 59
+   "rank": 58
   },
   {
    "name": "dsh-deepcanary",
@@ -2242,7 +2211,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 57,
-   "rank": 60
+   "rank": 59
   },
   {
    "name": "Aegis",
@@ -2283,7 +2252,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 57,
-   "rank": 61
+   "rank": 60
   },
   {
    "name": "token-meter",
@@ -2321,7 +2290,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 57,
-   "rank": 62
+   "rank": 61
   },
   {
    "name": "CapyMOA",
@@ -2356,7 +2325,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 57,
-   "rank": 63
+   "rank": 62
   },
   {
    "name": "spark-dashboard",
@@ -2390,7 +2359,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 57,
-   "rank": 64
+   "rank": 63
   },
   {
    "name": "traccia-py",
@@ -2422,47 +2391,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 57,
-   "rank": 65
-  },
-  {
-   "name": "agentacct",
-   "full_name": "mikehasa/agentacct",
-   "slug": "mikehasa-agentacct",
-   "url": "https://github.com/mikehasa/agentacct",
-   "owner": "mikehasa",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/91774998?v=4",
-   "stars": 752,
-   "forks": 79,
-   "open_issues": 61,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-10-03T12:59:48Z",
-   "created_at": "2026-07-24T16:28:06Z",
-   "description": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tokens spent. Local-first dashboard for Claude Code, Codex, OpenCode, and more. No login, no telemetry.",
-   "topics": [
-    "agent-observability",
-    "ai-agents",
-    "analytics",
-    "claude-code",
-    "cli",
-    "codex",
-    "coding-agent",
-    "cost-tracking",
-    "dashboard",
-    "developer-tools",
-    "devtools",
-    "llm",
-    "llmops",
-    "local-first",
-    "mcp",
-    "observability",
-    "opencode",
-    "python",
-    "token-usage"
-   ],
-   "category": "Agent Observability",
-   "momentum": 56,
-   "rank": 66
+   "rank": 64
   },
   {
    "name": "databuff",
@@ -2500,9 +2429,9 @@
     "sreagent",
     "tracing"
    ],
-   "category": "Agent Observability",
+   "category": "Tracing & Spans",
    "momentum": 56,
-   "rank": 67
+   "rank": 65
   },
   {
    "name": "tma1",
@@ -2543,7 +2472,40 @@
    ],
    "category": "Agent Observability",
    "momentum": 56,
-   "rank": 68
+   "rank": 66
+  },
+  {
+   "name": "ax",
+   "full_name": "Necmttn/ax",
+   "slug": "necmttn-ax",
+   "url": "https://github.com/Necmttn/ax",
+   "owner": "Necmttn",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/5212808?v=4",
+   "stars": 124,
+   "forks": 16,
+   "open_issues": 67,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-11-28T19:46:33Z",
+   "created_at": "2026-05-08T07:34:30Z",
+   "description": "the agent experience layer · observability + memory for AI coding agents (Claude Code + Codex) · local-first, typed, yours",
+   "topics": [
+    "agent-memory",
+    "agent-observability",
+    "ai-agents",
+    "bun",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "effect-ts",
+    "evidence-graph",
+    "llm-observability",
+    "surrealdb",
+    "typescript"
+   ],
+   "category": "Agent Observability",
+   "momentum": 56,
+   "rank": 67
   },
   {
    "name": "agent-trace",
@@ -2552,12 +2514,12 @@
    "url": "https://github.com/Siddhant-K-code/agent-trace",
    "owner": "Siddhant-K-code",
    "owner_avatar": "https://avatars.githubusercontent.com/u/55068936?v=4",
-   "stars": 110,
+   "stars": 111,
    "forks": 11,
-   "open_issues": 1,
+   "open_issues": 7,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-11-28T17:08:06Z",
+   "pushed_at": "2026-11-29T16:53:36Z",
    "created_at": "2026-03-15T08:09:45Z",
    "description": "Local evidence and replay for coding agents: replay what happened, see what the trace could not prove, and attach safe evidence to review. Claude Code, Codex, Copilot CLI, Gemini CLI, Cursor, MCP.",
    "topics": [
@@ -2584,7 +2546,82 @@
    ],
    "category": "Agent Observability",
    "momentum": 56,
+   "rank": 68
+  },
+  {
+   "name": "Made-With-ML",
+   "full_name": "GokuMohandas/Made-With-ML",
+   "slug": "gokumohandas-made-with-ml",
+   "url": "https://github.com/GokuMohandas/Made-With-ML",
+   "owner": "GokuMohandas",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8000987?v=4",
+   "stars": 50260,
+   "forks": 7836,
+   "open_issues": 25,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-03-04T23:44:21Z",
+   "created_at": "2018-11-05T03:44:27Z",
+   "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+   "topics": [
+    "data-engineering",
+    "data-quality",
+    "data-science",
+    "deep-learning",
+    "distributed-ml",
+    "distributed-training",
+    "llmops",
+    "llms",
+    "machine-learning",
+    "mlops",
+    "natural-language-processing",
+    "python",
+    "pytorch",
+    "ray"
+   ],
+   "category": "LLMOps Platforms",
+   "momentum": 55,
    "rank": 69
+  },
+  {
+   "name": "agentacct",
+   "full_name": "mikehasa/agentacct",
+   "slug": "mikehasa-agentacct",
+   "url": "https://github.com/mikehasa/agentacct",
+   "owner": "mikehasa",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/91774998?v=4",
+   "stars": 753,
+   "forks": 79,
+   "open_issues": 61,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-10-03T12:59:48Z",
+   "created_at": "2026-07-24T16:28:06Z",
+   "description": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tokens spent. Local-first dashboard for Claude Code, Codex, OpenCode, and more. No login, no telemetry.",
+   "topics": [
+    "agent-observability",
+    "ai-agents",
+    "analytics",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agent",
+    "cost-tracking",
+    "dashboard",
+    "developer-tools",
+    "devtools",
+    "llm",
+    "llmops",
+    "local-first",
+    "mcp",
+    "observability",
+    "opencode",
+    "python",
+    "token-usage"
+   ],
+   "category": "Agent Observability",
+   "momentum": 55,
+   "rank": 70
   },
   {
    "name": "heron",
@@ -2618,41 +2655,6 @@
     "vllm"
    ],
    "category": "Monitoring & Analytics",
-   "momentum": 56,
-   "rank": 70
-  },
-  {
-   "name": "Made-With-ML",
-   "full_name": "GokuMohandas/Made-With-ML",
-   "slug": "gokumohandas-made-with-ml",
-   "url": "https://github.com/GokuMohandas/Made-With-ML",
-   "owner": "GokuMohandas",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8000987?v=4",
-   "stars": 50228,
-   "forks": 7835,
-   "open_issues": 25,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-03-04T23:44:21Z",
-   "created_at": "2018-11-05T03:44:27Z",
-   "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
-   "topics": [
-    "data-engineering",
-    "data-quality",
-    "data-science",
-    "deep-learning",
-    "distributed-ml",
-    "distributed-training",
-    "llmops",
-    "llms",
-    "machine-learning",
-    "mlops",
-    "natural-language-processing",
-    "python",
-    "pytorch",
-    "ray"
-   ],
-   "category": "LLMOps Platforms",
    "momentum": 55,
    "rank": 71
   },
@@ -2665,10 +2667,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/4379176?v=4",
    "stars": 100,
    "forks": 11,
-   "open_issues": 3,
+   "open_issues": 2,
    "language": "Ruby",
    "license": "",
-   "pushed_at": "2026-11-27T09:43:50Z",
+   "pushed_at": "2026-11-29T01:25:51Z",
    "created_at": "2025-12-11T14:14:33Z",
    "description": "Monitor your LLM usage within your Rails application.",
    "topics": [
@@ -2688,10 +2690,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/51944801?v=4",
    "stars": 97,
    "forks": 5,
-   "open_issues": 7,
+   "open_issues": 8,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T17:55:29Z",
+   "pushed_at": "2026-11-29T18:17:43Z",
    "created_at": "2026-02-25T18:28:07Z",
    "description": "Official Monte Carlo toolkit for AI coding agents. Skills and plugins that bring data and agent observability — monitoring, triaging, troubleshooting, health checks  — into Claude Code, Cursor, and more.",
    "topics": [
@@ -2766,10 +2768,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/256682897?v=4",
    "stars": 77,
    "forks": 10,
-   "open_issues": 22,
+   "open_issues": 18,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-11-28T09:07:40Z",
+   "pushed_at": "2026-11-29T01:38:28Z",
    "created_at": "2026-01-23T00:26:06Z",
    "description": "htop for your AI costs — real-time terminal monitoring of LLM token usage and spending across providers and coding agents",
    "topics": [
@@ -2839,7 +2841,7 @@
    "url": "https://github.com/Arize-ai/arize-skills",
    "owner": "Arize-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
-   "stars": 75,
+   "stars": 76,
    "forks": 15,
    "open_issues": 41,
    "language": "Python",
@@ -2902,6 +2904,38 @@
    "rank": 78
   },
   {
+   "name": "client_python",
+   "full_name": "Arize-ai/client_python",
+   "slug": "arize-ai-client-python",
+   "url": "https://github.com/Arize-ai/client_python",
+   "owner": "Arize-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
+   "stars": 58,
+   "forks": 22,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-23T18:44:44Z",
+   "created_at": "2020-03-05T23:04:54Z",
+   "description": "A Python client to interact with Arize API",
+   "topics": [
+    "ai-monitoring",
+    "ai-observability",
+    "ai-roi",
+    "data-quality-monitoring",
+    "drift-monitoring",
+    "ml-monitoring",
+    "ml-observability",
+    "model-explainability",
+    "model-monitoring",
+    "model-performance-management",
+    "performance-monitoring"
+   ],
+   "category": "Drift & ML Monitoring",
+   "momentum": 52,
+   "rank": 79
+  },
+  {
    "name": "logfire-trainer-trace",
    "full_name": "neminov4030034/logfire-trainer-trace",
    "slug": "neminov4030034-logfire-trainer-trace",
@@ -2929,67 +2963,8 @@
     "transformers"
    ],
    "category": "Tracing & Spans",
-   "momentum": 53,
-   "rank": 79
-  },
-  {
-   "name": "AIOstack",
-   "full_name": "aurva-io/AIOstack",
-   "slug": "aurva-io-aiostack",
-   "url": "https://github.com/aurva-io/AIOstack",
-   "owner": "aurva-io",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/121385120?v=4",
-   "stars": 67,
-   "forks": 5,
-   "open_issues": 7,
-   "language": "Vue",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-18T03:55:41Z",
-   "created_at": "2025-08-23T09:31:37Z",
-   "description": "AI runtime inventory: discover shadow AI, trace LLM calls",
-   "topics": [
-    "access-controls",
-    "ai",
-    "ai-observability",
-    "aisecurity",
-    "shadow-ai",
-    "shadow-ai-detector"
-   ],
-   "category": "Tracing & Spans",
    "momentum": 52,
    "rank": 80
-  },
-  {
-   "name": "client_python",
-   "full_name": "Arize-ai/client_python",
-   "slug": "arize-ai-client-python",
-   "url": "https://github.com/Arize-ai/client_python",
-   "owner": "Arize-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
-   "stars": 57,
-   "forks": 22,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-23T18:44:44Z",
-   "created_at": "2020-03-05T23:04:54Z",
-   "description": "A Python client to interact with Arize API",
-   "topics": [
-    "ai-monitoring",
-    "ai-observability",
-    "ai-roi",
-    "data-quality-monitoring",
-    "drift-monitoring",
-    "ml-monitoring",
-    "ml-observability",
-    "model-explainability",
-    "model-monitoring",
-    "model-performance-management",
-    "performance-monitoring"
-   ],
-   "category": "Drift & ML Monitoring",
-   "momentum": 52,
-   "rank": 81
   },
   {
    "name": "serve",
@@ -3030,7 +3005,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 51,
-   "rank": 82
+   "rank": 81
   },
   {
    "name": "codex-usage-tracker",
@@ -3071,7 +3046,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 51,
-   "rank": 83
+   "rank": 82
   },
   {
    "name": "Penelopa.ai",
@@ -3080,7 +3055,7 @@
    "url": "https://github.com/chigwell/Penelopa.ai",
    "owner": "chigwell",
    "owner_avatar": "https://avatars.githubusercontent.com/u/36392751?v=4",
-   "stars": 133,
+   "stars": 134,
    "forks": 3,
    "open_issues": 0,
    "language": "JavaScript",
@@ -3104,38 +3079,70 @@
    ],
    "category": "Agent Observability",
    "momentum": 51,
+   "rank": 83
+  },
+  {
+   "name": "AIOstack",
+   "full_name": "aurva-io/AIOstack",
+   "slug": "aurva-io-aiostack",
+   "url": "https://github.com/aurva-io/AIOstack",
+   "owner": "aurva-io",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/121385120?v=4",
+   "stars": 67,
+   "forks": 5,
+   "open_issues": 7,
+   "language": "Vue",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-18T03:55:41Z",
+   "created_at": "2025-08-23T09:31:37Z",
+   "description": "AI runtime inventory: discover shadow AI, trace LLM calls",
+   "topics": [
+    "access-controls",
+    "ai",
+    "ai-observability",
+    "aisecurity",
+    "shadow-ai",
+    "shadow-ai-detector"
+   ],
+   "category": "Tracing & Spans",
+   "momentum": 51,
    "rank": 84
   },
   {
-   "name": "ax",
-   "full_name": "Necmttn/ax",
-   "slug": "necmttn-ax",
-   "url": "https://github.com/Necmttn/ax",
-   "owner": "Necmttn",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/5212808?v=4",
-   "stars": 124,
-   "forks": 16,
-   "open_issues": 43,
-   "language": "TypeScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-10-28T08:57:22Z",
-   "created_at": "2026-05-08T07:34:30Z",
-   "description": "the agent experience layer · observability + memory for AI coding agents (Claude Code + Codex) · local-first, typed, yours",
+   "name": "ampere",
+   "full_name": "socket-link/ampere",
+   "slug": "socket-link-ampere",
+   "url": "https://github.com/socket-link/ampere",
+   "owner": "socket-link",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/83672125?v=4",
+   "stars": 40,
+   "forks": 5,
+   "open_issues": 10,
+   "language": "Kotlin",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-29T07:40:58Z",
+   "created_at": "2023-11-27T21:34:49Z",
+   "description": "Observable AI cognition in Kotlin Multiplatform. Every agent decision emits a structured event.",
    "topics": [
-    "agent-memory",
-    "agent-observability",
+    "aaif",
+    "agent-orchestration",
     "ai-agents",
-    "bun",
-    "claude-code",
-    "codex",
-    "developer-tools",
-    "effect-ts",
-    "evidence-graph",
-    "llm-observability",
-    "surrealdb",
-    "typescript"
+    "ai-observability",
+    "android",
+    "anthropic",
+    "cognitive-architecture",
+    "glass-brain",
+    "ios",
+    "jvm",
+    "kotlin",
+    "kotlin-multiplatform",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "observable-ai",
+    "openai"
    ],
-   "category": "Agent Observability",
+   "category": "LLMOps Platforms",
    "momentum": 51,
    "rank": 85
   },
@@ -3166,7 +3173,7 @@
    "url": "https://github.com/TaewoooPark/Agent-Blackbox",
    "owner": "TaewoooPark",
    "owner_avatar": "https://avatars.githubusercontent.com/u/244519989?v=4",
-   "stars": 84,
+   "stars": 85,
    "forks": 13,
    "open_issues": 0,
    "language": "TypeScript",
@@ -3201,64 +3208,6 @@
    "rank": 87
   },
   {
-   "name": "llm-observability",
-   "full_name": "DataDog/llm-observability",
-   "slug": "datadog-llm-observability",
-   "url": "https://github.com/DataDog/llm-observability",
-   "owner": "DataDog",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/365230?v=4",
-   "stars": 81,
-   "forks": 15,
-   "open_issues": 16,
-   "language": "Jupyter Notebook",
-   "license": "",
-   "pushed_at": "2026-11-03T00:00:45Z",
-   "created_at": "2024-05-22T14:22:39Z",
-   "description": "Learn by example how to instrument Datadog's LLM Observability product",
-   "topics": [],
-   "category": "Tracing & Spans",
-   "momentum": 50,
-   "rank": 88
-  },
-  {
-   "name": "ampere",
-   "full_name": "socket-link/ampere",
-   "slug": "socket-link-ampere",
-   "url": "https://github.com/socket-link/ampere",
-   "owner": "socket-link",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/83672125?v=4",
-   "stars": 40,
-   "forks": 5,
-   "open_issues": 10,
-   "language": "Kotlin",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-22T18:23:50Z",
-   "created_at": "2023-11-27T21:34:49Z",
-   "description": "Observable AI cognition in Kotlin Multiplatform. Every agent decision emits a structured event.",
-   "topics": [
-    "aaif",
-    "agent-orchestration",
-    "ai-agents",
-    "ai-observability",
-    "android",
-    "anthropic",
-    "cognitive-architecture",
-    "glass-brain",
-    "ios",
-    "jvm",
-    "kotlin",
-    "kotlin-multiplatform",
-    "llm",
-    "mcp",
-    "multi-agent",
-    "observable-ai",
-    "openai"
-   ],
-   "category": "LLMOps Platforms",
-   "momentum": 50,
-   "rank": 89
-  },
-  {
    "name": "RagaAI-Catalyst",
    "full_name": "raga-ai-hub/RagaAI-Catalyst",
    "slug": "raga-ai-hub-ragaai-catalyst",
@@ -3289,7 +3238,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 49,
-   "rank": 90
+   "rank": 88
   },
   {
    "name": "agentpulse",
@@ -3298,7 +3247,7 @@
    "url": "https://github.com/jstuart0/agentpulse",
    "owner": "jstuart0",
    "owner_avatar": "https://avatars.githubusercontent.com/u/91067120?v=4",
-   "stars": 34,
+   "stars": 35,
    "forks": 9,
    "open_issues": 9,
    "language": "TypeScript",
@@ -3330,7 +3279,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 49,
-   "rank": 91
+   "rank": 89
   },
   {
    "name": "epi-recorder",
@@ -3341,10 +3290,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/106313018?v=4",
    "stars": 29,
    "forks": 5,
-   "open_issues": 5,
+   "open_issues": 4,
    "language": "HTML",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:42:09Z",
+   "pushed_at": "2026-11-29T18:59:33Z",
    "created_at": "2025-11-24T11:38:39Z",
    "description": "Tamper-evident AI auditability, explainability & decision records. Seal OpenAI/LangChain/MCP runs into offline-verifiable .epi files.",
    "topics": [
@@ -3371,7 +3320,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 49,
-   "rank": 92
+   "rank": 90
   },
   {
    "name": "agentops",
@@ -3380,8 +3329,8 @@
    "url": "https://github.com/AgentOps-AI/agentops",
    "owner": "AgentOps-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/140554352?v=4",
-   "stars": 5974,
-   "forks": 665,
+   "stars": 5977,
+   "forks": 666,
    "open_issues": 208,
    "language": "Python",
    "license": "MIT",
@@ -3409,7 +3358,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 48,
-   "rank": 93
+   "rank": 91
   },
   {
    "name": "open-bias",
@@ -3450,7 +3399,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 48,
-   "rank": 94
+   "rank": 92
   },
   {
    "name": "dsh-maze",
@@ -3483,7 +3432,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 48,
-   "rank": 95
+   "rank": 93
   },
   {
    "name": "cyclops",
@@ -3521,7 +3470,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 48,
-   "rank": 96
+   "rank": 94
   },
   {
    "name": "otellix",
@@ -3541,7 +3490,7 @@
    "topics": [],
    "category": "Tracing & Spans",
    "momentum": 48,
-   "rank": 97
+   "rank": 95
   },
   {
    "name": "fiddler-examples",
@@ -3564,8 +3513,8 @@
     "model-monitoring"
    ],
    "category": "Monitoring & Analytics",
-   "momentum": 46,
-   "rank": 98
+   "momentum": 45,
+   "rank": 96
   },
   {
    "name": "metrora",
@@ -3602,7 +3551,47 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 45,
-   "rank": 99
+   "rank": 97
+  },
+  {
+   "name": "wyrd",
+   "full_name": "bohmian-ai/wyrd",
+   "slug": "bohmian-ai-wyrd",
+   "url": "https://github.com/bohmian-ai/wyrd",
+   "owner": "bohmian-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/293175098?v=4",
+   "stars": 14,
+   "forks": 0,
+   "open_issues": 105,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-27T16:17:48Z",
+   "created_at": "2026-09-23T15:42:20Z",
+   "description": "Build verification workflows that fit your systems. Declare requirements, observe real behavior, and verify outcomes with open-source building blocks.",
+   "topics": [
+    "agent-evaluation",
+    "ai-agents",
+    "ai-assurance",
+    "ai-infrastructure",
+    "ai-observability",
+    "apache-iceberg",
+    "continuous-verification",
+    "datafusion",
+    "durable-execution",
+    "llm-evaluation",
+    "llm-observability",
+    "mlops",
+    "olap",
+    "opentelemetry",
+    "runtime-verification",
+    "rust",
+    "verfication",
+    "workflow-engine",
+    "workflow-orchestration"
+   ],
+   "category": "Tracing & Spans",
+   "momentum": 45,
+   "rank": 98
   },
   {
    "name": "observecraft",
@@ -3640,47 +3629,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 45,
-   "rank": 100
-  },
-  {
-   "name": "wyrd",
-   "full_name": "bohmian-ai/wyrd",
-   "slug": "bohmian-ai-wyrd",
-   "url": "https://github.com/bohmian-ai/wyrd",
-   "owner": "bohmian-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/293175098?v=4",
-   "stars": 13,
-   "forks": 0,
-   "open_issues": 105,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-27T16:17:48Z",
-   "created_at": "2026-09-23T15:42:20Z",
-   "description": "Build verification workflows that fit your systems. Declare requirements, observe real behavior, and verify outcomes with open-source building blocks.",
-   "topics": [
-    "agent-evaluation",
-    "ai-agents",
-    "ai-assurance",
-    "ai-infrastructure",
-    "ai-observability",
-    "apache-iceberg",
-    "continuous-verification",
-    "datafusion",
-    "durable-execution",
-    "llm-evaluation",
-    "llm-observability",
-    "mlops",
-    "olap",
-    "opentelemetry",
-    "runtime-verification",
-    "rust",
-    "verfication",
-    "workflow-engine",
-    "workflow-orchestration"
-   ],
-   "category": "Tracing & Spans",
-   "momentum": 45,
-   "rank": 101
+   "rank": 99
   },
   {
    "name": "superduper",
@@ -3721,7 +3670,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 44,
-   "rank": 102
+   "rank": 100
   },
   {
    "name": "breadcrumb",
@@ -3741,7 +3690,7 @@
    "topics": [],
    "category": "Tracing & Spans",
    "momentum": 44,
-   "rank": 103
+   "rank": 101
   },
   {
    "name": "govllm",
@@ -3781,7 +3730,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 44,
-   "rank": 104
+   "rank": 102
   },
   {
    "name": "obslab-llm-observability",
@@ -3813,7 +3762,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 44,
-   "rank": 105
+   "rank": 103
   },
   {
    "name": "Spanlens",
@@ -3853,7 +3802,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 44,
-   "rank": 106
+   "rank": 104
   },
   {
    "name": "rag-ops",
@@ -3887,7 +3836,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 43,
-   "rank": 107
+   "rank": 105
   },
   {
    "name": "deepchecks",
@@ -3922,7 +3871,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 42,
-   "rank": 108
+   "rank": 106
   },
   {
    "name": "costclaw-telemetry",
@@ -3953,7 +3902,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 42,
-   "rank": 109
+   "rank": 107
   },
   {
    "name": "lumen",
@@ -3994,7 +3943,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 42,
-   "rank": 110
+   "rank": 108
   },
   {
    "name": "nannyml",
@@ -4004,7 +3953,7 @@
    "owner": "NannyML",
    "owner_avatar": "https://avatars.githubusercontent.com/u/94110493?v=4",
    "stars": 2163,
-   "forks": 223,
+   "forks": 224,
    "open_issues": 7,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4031,7 +3980,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 39,
-   "rank": 111
+   "rank": 109
   },
   {
    "name": "claude-code-hooks-multi-agent-observability",
@@ -4051,7 +4000,7 @@
    "topics": [],
    "category": "Agent Observability",
    "momentum": 37,
-   "rank": 112
+   "rank": 110
   },
   {
    "name": "MCPSpend",
@@ -4082,7 +4031,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 37,
-   "rank": 113
+   "rank": 111
   },
   {
    "name": "langtrace",
@@ -4091,7 +4040,7 @@
    "url": "https://github.com/Scale3-Labs/langtrace",
    "owner": "Scale3-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110545750?v=4",
-   "stars": 1237,
+   "stars": 1238,
    "forks": 128,
    "open_issues": 2,
    "language": "TypeScript",
@@ -4117,7 +4066,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 36,
-   "rank": 114
+   "rank": 112
   },
   {
    "name": "oss-llmops-stack",
@@ -4151,7 +4100,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 36,
-   "rank": 115
+   "rank": 113
   },
   {
    "name": "llm.report",
@@ -4161,7 +4110,7 @@
    "owner": "dillionverma",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16860528?v=4",
    "stars": 1017,
-   "forks": 86,
+   "forks": 85,
    "open_issues": 22,
    "language": "TypeScript",
    "license": "GPL-3.0",
@@ -4185,7 +4134,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 35,
-   "rank": 116
+   "rank": 114
   },
   {
    "name": "langkit",
@@ -4213,7 +4162,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 35,
-   "rank": 117
+   "rank": 115
   },
   {
    "name": "energy-forecasting",
@@ -4254,7 +4203,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 35,
-   "rank": 118
+   "rank": 116
   },
   {
    "name": "langcorn",
@@ -4286,7 +4235,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 35,
-   "rank": 119
+   "rank": 117
   },
   {
    "name": "llmops-python-package",
@@ -4306,7 +4255,7 @@
    "topics": [],
    "category": "LLMOps Platforms",
    "momentum": 35,
-   "rank": 120
+   "rank": 118
   },
   {
    "name": "Axon",
@@ -4338,7 +4287,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 35,
-   "rank": 121
+   "rank": 119
   },
   {
    "name": "llmops",
@@ -4362,7 +4311,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 35,
-   "rank": 122
+   "rank": 120
   },
   {
    "name": "openllmetry-js",
@@ -4396,7 +4345,78 @@
     "typescript"
    ],
    "category": "Tracing & Spans",
-   "momentum": 34,
+   "momentum": 33,
+   "rank": 121
+  },
+  {
+   "name": "clawtrace",
+   "full_name": "epsilla-cloud/clawtrace",
+   "slug": "epsilla-cloud-clawtrace",
+   "url": "https://github.com/epsilla-cloud/clawtrace",
+   "owner": "epsilla-cloud",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/132872759?v=4",
+   "stars": 48,
+   "forks": 11,
+   "open_issues": 3,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-08-15T02:47:12Z",
+   "created_at": "2026-04-10T01:51:17Z",
+   "description": "Make your OpenClaw agents better, cheaper, and faster.",
+   "topics": [
+    "agent-observability",
+    "agent-telemetry",
+    "ai-agent",
+    "ai-agent-observability",
+    "ai-evaluation",
+    "ai-observability",
+    "automomous-agents",
+    "claude-harness",
+    "open-telemetry",
+    "openclaw",
+    "openclaw-plugin",
+    "openclaw-skills",
+    "self-evolving-agents",
+    "self-evolving-ai",
+    "telemetry"
+   ],
+   "category": "Agent Observability",
+   "momentum": 33,
+   "rank": 122
+  },
+  {
+   "name": "aqueduct",
+   "full_name": "RunLLM/aqueduct",
+   "slug": "runllm-aqueduct",
+   "url": "https://github.com/RunLLM/aqueduct",
+   "owner": "RunLLM",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/74574122?v=4",
+   "stars": 516,
+   "forks": 20,
+   "open_issues": 11,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed_at": "2023-06-07T19:24:59Z",
+   "created_at": "2022-05-27T03:07:09Z",
+   "description": "Aqueduct is no longer being maintained. Aqueduct allows you to run LLM and ML workloads on any cloud infrastructure.",
+   "topics": [
+    "ai",
+    "data",
+    "data-science",
+    "kubernetes",
+    "llm",
+    "llms",
+    "machine-learning",
+    "ml",
+    "ml-infrastructure",
+    "ml-monitoring",
+    "mlops",
+    "orchestration",
+    "python",
+    "python3"
+   ],
+   "category": "Monitoring & Analytics",
+   "momentum": 32,
    "rank": 123
   },
   {
@@ -4436,79 +4456,8 @@
     "security"
    ],
    "category": "Monitoring & Analytics",
-   "momentum": 33,
-   "rank": 124
-  },
-  {
-   "name": "clawtrace",
-   "full_name": "epsilla-cloud/clawtrace",
-   "slug": "epsilla-cloud-clawtrace",
-   "url": "https://github.com/epsilla-cloud/clawtrace",
-   "owner": "epsilla-cloud",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/132872759?v=4",
-   "stars": 48,
-   "forks": 11,
-   "open_issues": 3,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-08-15T02:47:12Z",
-   "created_at": "2026-04-10T01:51:17Z",
-   "description": "Make your OpenClaw agents better, cheaper, and faster.",
-   "topics": [
-    "agent-observability",
-    "agent-telemetry",
-    "ai-agent",
-    "ai-agent-observability",
-    "ai-evaluation",
-    "ai-observability",
-    "automomous-agents",
-    "claude-harness",
-    "open-telemetry",
-    "openclaw",
-    "openclaw-plugin",
-    "openclaw-skills",
-    "self-evolving-agents",
-    "self-evolving-ai",
-    "telemetry"
-   ],
-   "category": "Agent Observability",
-   "momentum": 33,
-   "rank": 125
-  },
-  {
-   "name": "aqueduct",
-   "full_name": "RunLLM/aqueduct",
-   "slug": "runllm-aqueduct",
-   "url": "https://github.com/RunLLM/aqueduct",
-   "owner": "RunLLM",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/74574122?v=4",
-   "stars": 516,
-   "forks": 20,
-   "open_issues": 11,
-   "language": "Go",
-   "license": "Apache-2.0",
-   "pushed_at": "2023-06-07T19:24:59Z",
-   "created_at": "2022-05-27T03:07:09Z",
-   "description": "Aqueduct is no longer being maintained. Aqueduct allows you to run LLM and ML workloads on any cloud infrastructure.",
-   "topics": [
-    "ai",
-    "data",
-    "data-science",
-    "kubernetes",
-    "llm",
-    "llms",
-    "machine-learning",
-    "ml",
-    "ml-infrastructure",
-    "ml-monitoring",
-    "mlops",
-    "orchestration",
-    "python",
-    "python3"
-   ],
-   "category": "Monitoring & Analytics",
    "momentum": 32,
-   "rank": 126
+   "rank": 124
   },
   {
    "name": "palico-ai",
@@ -4548,7 +4497,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 30,
-   "rank": 127
+   "rank": 125
   },
   {
    "name": "llamaduo",
@@ -4571,7 +4520,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 29,
-   "rank": 128
+   "rank": 126
   },
   {
    "name": "hermes-labyrinth",
@@ -4599,7 +4548,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 29,
-   "rank": 129
+   "rank": 127
   },
   {
    "name": "claw-lens",
@@ -4631,7 +4580,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 29,
-   "rank": 130
+   "rank": 128
   },
   {
    "name": "starwhale",
@@ -4664,7 +4613,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 28,
-   "rank": 131
+   "rank": 129
   },
   {
    "name": "PWPAE-Concept-Drift-Detection-and-Adaptation",
@@ -4702,7 +4651,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 27,
-   "rank": 132
+   "rank": 130
   },
   {
    "name": "vetiver-python",
@@ -4728,75 +4677,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 27,
-   "rank": 133
-  },
-  {
-   "name": "aperture",
-   "full_name": "anyin-ai/aperture",
-   "slug": "anyin-ai-aperture",
-   "url": "https://github.com/anyin-ai/aperture",
-   "owner": "anyin-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/48753933?v=4",
-   "stars": 32,
-   "forks": 4,
-   "open_issues": 4,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-07-21T15:48:25Z",
-   "created_at": "2026-03-09T00:05:44Z",
-   "description": "Open-source AI visibility monitoring and analytics. Track how your brand appears across ChatGPT, Perplexity, Google AI Overviews, and other LLMs. BYOK. Self-hosted. Free alternative to Profound and Peec AI.",
-   "topics": [
-    "aeo",
-    "ai-engine-optimization",
-    "ai-search",
-    "ai-search-optimization",
-    "ai-visibility",
-    "analytics",
-    "answer-engine-optimization",
-    "brand-monitoring",
-    "byok",
-    "competitor-analysis",
-    "generative-ai",
-    "generative-engine-optimization",
-    "geo",
-    "llm",
-    "llm-monitoring",
-    "marketing",
-    "observability",
-    "self-hosted",
-    "seo",
-    "seo-audit"
-   ],
-   "category": "Monitoring & Analytics",
-   "momentum": 27,
-   "rank": 134
-  },
-  {
-   "name": "claudehome",
-   "full_name": "dinesh-git17/claudehome",
-   "slug": "dinesh-git17-claudehome",
-   "url": "https://github.com/dinesh-git17/claudehome",
-   "owner": "dinesh-git17",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/195835513?v=4",
-   "stars": 30,
-   "forks": 10,
-   "open_issues": 5,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-07-23T13:45:18Z",
-   "created_at": "2026-01-15T23:46:34Z",
-   "description": "An architectural persistence experiment for large language models. Claude’s Home gives an AI time, memory, and place by combining scheduled execution with a durable filesystem, allowing one continuous instance to reflect, create, and evolve across sessions.",
-   "topics": [
-    "ai-experiments",
-    "ai-observability",
-    "ai-persistence",
-    "experimental-ai",
-    "human-ai-interaction",
-    "llm-architecture"
-   ],
-   "category": "LLMOps Platforms",
-   "momentum": 27,
-   "rank": 135
+   "rank": 131
   },
   {
    "name": "whitebox",
@@ -4837,7 +4718,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 26,
-   "rank": 136
+   "rank": 132
   },
   {
    "name": "example-rag-app",
@@ -4861,7 +4742,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 26,
-   "rank": 137
+   "rank": 133
   },
   {
    "name": "OpenLLM-Monitor",
@@ -4895,7 +4776,75 @@
    ],
    "category": "Online Evaluation",
    "momentum": 26,
-   "rank": 138
+   "rank": 134
+  },
+  {
+   "name": "aperture",
+   "full_name": "anyin-ai/aperture",
+   "slug": "anyin-ai-aperture",
+   "url": "https://github.com/anyin-ai/aperture",
+   "owner": "anyin-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/48753933?v=4",
+   "stars": 32,
+   "forks": 4,
+   "open_issues": 4,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-07-21T15:48:25Z",
+   "created_at": "2026-03-09T00:05:44Z",
+   "description": "Open-source AI visibility monitoring and analytics. Track how your brand appears across ChatGPT, Perplexity, Google AI Overviews, and other LLMs. BYOK. Self-hosted. Free alternative to Profound and Peec AI.",
+   "topics": [
+    "aeo",
+    "ai-engine-optimization",
+    "ai-search",
+    "ai-search-optimization",
+    "ai-visibility",
+    "analytics",
+    "answer-engine-optimization",
+    "brand-monitoring",
+    "byok",
+    "competitor-analysis",
+    "generative-ai",
+    "generative-engine-optimization",
+    "geo",
+    "llm",
+    "llm-monitoring",
+    "marketing",
+    "observability",
+    "self-hosted",
+    "seo",
+    "seo-audit"
+   ],
+   "category": "Monitoring & Analytics",
+   "momentum": 26,
+   "rank": 135
+  },
+  {
+   "name": "claudehome",
+   "full_name": "dinesh-git17/claudehome",
+   "slug": "dinesh-git17-claudehome",
+   "url": "https://github.com/dinesh-git17/claudehome",
+   "owner": "dinesh-git17",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/195835513?v=4",
+   "stars": 30,
+   "forks": 10,
+   "open_issues": 5,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-07-23T13:45:18Z",
+   "created_at": "2026-01-15T23:46:34Z",
+   "description": "An architectural persistence experiment for large language models. Claude’s Home gives an AI time, memory, and place by combining scheduled execution with a durable filesystem, allowing one continuous instance to reflect, create, and evolve across sessions.",
+   "topics": [
+    "ai-experiments",
+    "ai-observability",
+    "ai-persistence",
+    "experimental-ai",
+    "human-ai-interaction",
+    "llm-architecture"
+   ],
+   "category": "LLMOps Platforms",
+   "momentum": 26,
+   "rank": 136
   },
   {
    "name": "ai-system",
@@ -4921,7 +4870,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 25,
-   "rank": 139
+   "rank": 137
   },
   {
    "name": "athina-sdk",
@@ -4949,7 +4898,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 25,
-   "rank": 140
+   "rank": 138
   },
   {
    "name": "kitchenai",
@@ -4979,7 +4928,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 25,
-   "rank": 141
+   "rank": 139
   },
   {
    "name": "agentwatch",
@@ -5014,7 +4963,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 25,
-   "rank": 142
+   "rank": 140
   },
   {
    "name": "kube-llmops",
@@ -5050,7 +4999,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 25,
-   "rank": 143
+   "rank": 141
   },
   {
    "name": "radicalbit-ai-monitoring",
@@ -5083,6 +5032,68 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 25,
+   "rank": 142
+  },
+  {
+   "name": "amazon-sagemaker-mlops-workshop",
+   "full_name": "aws-samples/amazon-sagemaker-mlops-workshop",
+   "slug": "aws-samples-amazon-sagemaker-mlops-workshop",
+   "url": "https://github.com/aws-samples/amazon-sagemaker-mlops-workshop",
+   "owner": "aws-samples",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8931462?v=4",
+   "stars": 113,
+   "forks": 30,
+   "open_issues": 3,
+   "language": "Jupyter Notebook",
+   "license": "MIT-0",
+   "pushed_at": "2025-03-25T11:34:19Z",
+   "created_at": "2021-03-10T07:24:51Z",
+   "description": "MLOps workshop with Amazon SageMaker",
+   "topics": [
+    "amazon-sagemaker",
+    "machine-learning",
+    "mlops-workshop",
+    "model-monitoring",
+    "sagemaker",
+    "sagemaker-deployment",
+    "sagemaker-pipelines",
+    "sagemaker-processing",
+    "sagemaker-studio",
+    "tensorflow2"
+   ],
+   "category": "Monitoring & Analytics",
+   "momentum": 24,
+   "rank": 143
+  },
+  {
+   "name": "arcadia",
+   "full_name": "kubeagi/arcadia",
+   "slug": "kubeagi-arcadia",
+   "url": "https://github.com/kubeagi/arcadia",
+   "owner": "kubeagi",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/138267431?v=4",
+   "stars": 112,
+   "forks": 27,
+   "open_issues": 63,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed_at": "2024-09-21T07:08:55Z",
+   "created_at": "2023-07-19T06:56:47Z",
+   "description": "A diverse, simple, and secure all-in-one LLMOps platform",
+   "topics": [
+    "agents",
+    "golang",
+    "kubernetes",
+    "langchain",
+    "large-language-models",
+    "llm",
+    "llmops",
+    "rag",
+    "real-time-data",
+    "retrieval-augmented-generation"
+   ],
+   "category": "LLMOps Platforms",
+   "momentum": 24,
    "rank": 144
   },
   {
@@ -5115,70 +5126,8 @@
     "token-counter"
    ],
    "category": "Monitoring & Analytics",
-   "momentum": 25,
+   "momentum": 24,
    "rank": 145
-  },
-  {
-   "name": "amazon-sagemaker-mlops-workshop",
-   "full_name": "aws-samples/amazon-sagemaker-mlops-workshop",
-   "slug": "aws-samples-amazon-sagemaker-mlops-workshop",
-   "url": "https://github.com/aws-samples/amazon-sagemaker-mlops-workshop",
-   "owner": "aws-samples",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8931462?v=4",
-   "stars": 113,
-   "forks": 30,
-   "open_issues": 3,
-   "language": "Jupyter Notebook",
-   "license": "MIT-0",
-   "pushed_at": "2025-03-25T11:34:19Z",
-   "created_at": "2021-03-10T07:24:51Z",
-   "description": "MLOps workshop with Amazon SageMaker",
-   "topics": [
-    "amazon-sagemaker",
-    "machine-learning",
-    "mlops-workshop",
-    "model-monitoring",
-    "sagemaker",
-    "sagemaker-deployment",
-    "sagemaker-pipelines",
-    "sagemaker-processing",
-    "sagemaker-studio",
-    "tensorflow2"
-   ],
-   "category": "Monitoring & Analytics",
-   "momentum": 24,
-   "rank": 146
-  },
-  {
-   "name": "arcadia",
-   "full_name": "kubeagi/arcadia",
-   "slug": "kubeagi-arcadia",
-   "url": "https://github.com/kubeagi/arcadia",
-   "owner": "kubeagi",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/138267431?v=4",
-   "stars": 112,
-   "forks": 27,
-   "open_issues": 63,
-   "language": "Go",
-   "license": "Apache-2.0",
-   "pushed_at": "2024-09-21T07:08:55Z",
-   "created_at": "2023-07-19T06:56:47Z",
-   "description": "A diverse, simple, and secure all-in-one LLMOps platform",
-   "topics": [
-    "agents",
-    "golang",
-    "kubernetes",
-    "langchain",
-    "large-language-models",
-    "llm",
-    "llmops",
-    "rag",
-    "real-time-data",
-    "retrieval-augmented-generation"
-   ],
-   "category": "LLMOps Platforms",
-   "momentum": 24,
-   "rank": 147
   },
   {
    "name": "artifex",
@@ -5214,8 +5163,8 @@
     "text-classification"
    ],
    "category": "Online Evaluation",
-   "momentum": 24,
-   "rank": 148
+   "momentum": 23,
+   "rank": 146
   },
   {
    "name": "azure-databricks-mlops-mlflow",
@@ -5248,7 +5197,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 23,
-   "rank": 149
+   "rank": 147
   },
   {
    "name": "llm-production-toolkit",
@@ -5268,7 +5217,7 @@
    "topics": [],
    "category": "Online Evaluation",
    "momentum": 23,
-   "rank": 150
+   "rank": 148
   },
   {
    "name": "mcp-gateway",
@@ -5307,7 +5256,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 23,
-   "rank": 151
+   "rank": 149
   },
   {
    "name": "aitour-llmops-with-gen-ai-tools",
@@ -5327,7 +5276,7 @@
    "topics": [],
    "category": "LLMOps Platforms",
    "momentum": 23,
-   "rank": 152
+   "rank": 150
   },
   {
    "name": "nbox",
@@ -5363,7 +5312,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 23,
-   "rank": 153
+   "rank": 151
   },
   {
    "name": "inferencedb",
@@ -5390,7 +5339,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 22,
-   "rank": 154
+   "rank": 152
   },
   {
    "name": "parea-sdk-py",
@@ -5423,7 +5372,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 22,
-   "rank": 155
+   "rank": 153
   },
   {
    "name": "full-stack-on-prem-cv-mlops",
@@ -5464,7 +5413,7 @@
    ],
    "category": "Drift & ML Monitoring",
    "momentum": 21,
-   "rank": 156
+   "rank": 154
   },
   {
    "name": "everything-ai",
@@ -5495,7 +5444,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 20,
-   "rank": 157
+   "rank": 155
   },
   {
    "name": "model-status",
@@ -5526,7 +5475,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 19,
-   "rank": 158
+   "rank": 156
   },
   {
    "name": "polos",
@@ -5557,7 +5506,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 19,
-   "rank": 159
+   "rank": 157
   },
   {
    "name": "Traceplane",
@@ -5589,7 +5538,7 @@
    ],
    "category": "LLMOps Platforms",
    "momentum": 18,
-   "rank": 160
+   "rank": 158
   },
   {
    "name": "voicedoc-agent",
@@ -5630,7 +5579,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 18,
-   "rank": 161
+   "rank": 159
   },
   {
    "name": "GPT-OSS-MoE-ExpertFingerprinting",
@@ -5671,7 +5620,7 @@
    ],
    "category": "Online Evaluation",
    "momentum": 18,
-   "rank": 162
+   "rank": 160
   },
   {
    "name": "claude_telemetry",
@@ -5704,7 +5653,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 18,
-   "rank": 163
+   "rank": 161
   },
   {
    "name": "claude-code-metrics-prometheus",
@@ -5736,7 +5685,7 @@
    ],
    "category": "Agent Observability",
    "momentum": 15,
-   "rank": 164
+   "rank": 162
   },
   {
    "name": "openclaw-trace",
@@ -5764,7 +5713,7 @@
    ],
    "category": "Tracing & Spans",
    "momentum": 14,
-   "rank": 165
+   "rank": 163
   },
   {
    "name": "agentic-field-manual",
@@ -5797,7 +5746,7 @@
    ],
    "category": "Monitoring & Analytics",
    "momentum": 14,
-   "rank": 166
+   "rank": 164
   }
  ]
 }
