@@ -367,6 +367,29 @@
         }
       ],
       "evidence_sha256": "9925fdb5207258ca74a27f54bd300f3a9c4f53c0ce8e3074d0b78a33dccecbe4"
+    },
+    {
+      "slug": "sheltercosmo-rilldex-rl-studio",
+      "entity": "Sheltercosmo/Rilldex-RL-Studio",
+      "canonical_url": "https://observability.kymatalabs.com/p/sheltercosmo-rilldex-rl-studio/",
+      "repository": "https://github.com/Sheltercosmo/Rilldex-RL-Studio",
+      "summary": "Publisher description of Sheltercosmo/Rilldex-RL-Studio: RL observability for LLM agents: behavior maps, native trainer metrics, rollout investigations, and Python/SQL analysis. The saved 2026-12-02 catalog classified it under Agent Observability.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Observability work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T09:09:33.269851+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "25aca1147834e7103b5be4e36afcbe635f770288",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Sheltercosmo/Rilldex-RL-Studio/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "14c25006b1ba9968bcba0b55dfeb7b146bc2c881b05ec588aafe37848223ba0c",
+          "blob_sha": "a07179991e9fd2cd23fa8db1bf853c5f16741584"
+        }
+      ],
+      "evidence_sha256": "14c25006b1ba9968bcba0b55dfeb7b146bc2c881b05ec588aafe37848223ba0c"
     }
   ],
   "retirements": [],
