@@ -390,6 +390,29 @@
         }
       ],
       "evidence_sha256": "14c25006b1ba9968bcba0b55dfeb7b146bc2c881b05ec588aafe37848223ba0c"
+    },
+    {
+      "slug": "taewooopark-agent-blackbox",
+      "entity": "TaewoooPark/Agent-Blackbox",
+      "canonical_url": "https://observability.kymatalabs.com/p/taewooopark-agent-blackbox/",
+      "repository": "https://github.com/TaewoooPark/Agent-Blackbox",
+      "summary": "Publisher description of TaewoooPark/Agent-Blackbox: Local-first flight recorder for coding agents : replay every run as a live session map, score the context bill, and write the fix back into AGENTS.md, no API key, one npx command. The saved 2026-12-03 catalog classified it under Agent Observability.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Observability work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-03T13:35:48.047468+00:00",
+      "reviewed_on": "2026-12-04",
+      "last_successful_source_commit": "28daf5ca6ff1d70442fb20154baf536ed075f7e7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-04 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/TaewoooPark/Agent-Blackbox/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "d4e8db20efb062256307ade6c990d9691ec8e09896272da2f06de82e5cb5e46b",
+          "blob_sha": "a43eec8c31bfbc88856a5f474276a0a50ecaf89f"
+        }
+      ],
+      "evidence_sha256": "d4e8db20efb062256307ade6c990d9691ec8e09896272da2f06de82e5cb5e46b"
     }
   ],
   "retirements": [],
