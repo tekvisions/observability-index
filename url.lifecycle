@@ -437,6 +437,28 @@
         }
       ],
       "evidence_sha256": "64e730f006436b1e3bba434bfa0bf2a4e8041a0449e9e6dcb240b7495e5293c5"
+    },
+    {
+      "slug": "runllm-aqueduct",
+      "entity": "RunLLM/aqueduct",
+      "canonical_url": "https://observability.kymatalabs.com/p/runllm-aqueduct/",
+      "repository": "https://github.com/RunLLM/aqueduct",
+      "summary": "The saved 2026-12-12 catalog classified RunLLM/aqueduct under Monitoring & Analytics and recorded the publisher description: Aqueduct is no longer being maintained. Aqueduct allows you to run LLM and ML workloads on any cloud infrastructure. The publisher repository returned HTTP 404 on the GitHub API during the 2026-12-13 check; that does not establish whether it was deleted, renamed without a redirect or made private.",
+      "selection_context": "Use this dated reference to trace the previously indexed project and its historical catalog classification; choose a currently available alternative from the ranked catalog.",
+      "limitations": "The publisher source is currently unavailable, so this reference relies on an archived copy of its page from January 2026. Current documentation, installation, licensing and maintenance could not be verified. No current rank or momentum score is assigned, and no runtime test or benchmark is claimed.",
+      "last_catalog_snapshot": "2026-12-12T04:20:36.279666+00:00",
+      "reviewed_on": "2026-12-13",
+      "last_successful_source_commit": "90b3005a6a8bc508722165a4f16370fd2a5ba1a6",
+      "decision": "Preserve the existing published URL as a dated historical reference while the publisher source is unavailable.",
+      "upstream_status": "publisher source unavailable (HTTP 404) on the 2026-12-13 automated check; archived copy used",
+      "primary_sources": [
+        {
+          "url": "https://web.archive.org/web/20260128194038/https://github.com/RunLLM/aqueduct",
+          "title": "Archived publisher page (Wayback Machine capture 2026-01-28)",
+          "evidence_sha256": "b20ee38108ba51aedd5fc080cce2696042eae52c3007b60c1d757f95fbc2f455"
+        }
+      ],
+      "evidence_sha256": "b20ee38108ba51aedd5fc080cce2696042eae52c3007b60c1d757f95fbc2f455"
     }
   ],
   "retirements": [],
