@@ -459,6 +459,29 @@
         }
       ],
       "evidence_sha256": "b20ee38108ba51aedd5fc080cce2696042eae52c3007b60c1d757f95fbc2f455"
+    },
+    {
+      "slug": "whoisrade-agentic-field-manual",
+      "entity": "whoisrade/agentic-field-manual",
+      "canonical_url": "https://observability.kymatalabs.com/p/whoisrade-agentic-field-manual/",
+      "repository": "https://github.com/whoisrade/agentic-field-manual",
+      "summary": "Publisher description of whoisrade/agentic-field-manual: Production operations framework for AI-powered SaaS. The architectural patterns, failure modes, and operational playbooks that determine whether your AI systems scale profitably or fail expensively. The saved 2026-12-14 catalog classified it under Monitoring & Analytics.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Monitoring & Analytics work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T02:32:49.518653+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "6df4ac5e9cc5c3a8a0f6b9b7213c81f840095a4f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/whoisrade/agentic-field-manual/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "736da3d1515218035a465fcf0e716d8383a5f3039fcb5b7997ea282b25396f00",
+          "blob_sha": "997a48bf4c7e4fb88c83760ba40789e4c2ea256e"
+        }
+      ],
+      "evidence_sha256": "736da3d1515218035a465fcf0e716d8383a5f3039fcb5b7997ea282b25396f00"
     }
   ],
   "retirements": [],
