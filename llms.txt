@@ -2,8 +2,8 @@
 
 > The Observability Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T05:05:54.778030+00:00
-Current catalog records: 167
+Snapshot collected: 2026-12-16T20:21:03.707231+00:00
+Current catalog records: 165
 
 ## Sources and interpretation
 
@@ -36,32 +36,32 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Agenta-AI/agenta](https://observability.kymatalabs.com/p/agenta-ai-agenta/) — Agent Observability
 - [latitude-dev/latitude-llm](https://observability.kymatalabs.com/p/latitude-dev-latitude-llm/) — Agent Observability
 - [pydantic/logfire](https://observability.kymatalabs.com/p/pydantic-logfire/) — Agent Observability
-- [truera/trulens](https://observability.kymatalabs.com/p/truera-trulens/) — Agent Observability
-- [yuhuan-dev/antigravity-usage-monitor](https://observability.kymatalabs.com/p/yuhuan-dev-antigravity-usage-monitor/) — Agent Observability
 - [lmnr-ai/lmnr](https://observability.kymatalabs.com/p/lmnr-ai-lmnr/) — Agent Observability
+- [yuhuan-dev/antigravity-usage-monitor](https://observability.kymatalabs.com/p/yuhuan-dev-antigravity-usage-monitor/) — Agent Observability
+- [truera/trulens](https://observability.kymatalabs.com/p/truera-trulens/) — Agent Observability
 - [liaohch3/claude-tap](https://observability.kymatalabs.com/p/liaohch3-claude-tap/) — Agent Observability
 - [openlit/openlit](https://observability.kymatalabs.com/p/openlit-openlit/) — Agent Observability
 - [elviscjn-cjn/antigravity-context-viewer](https://observability.kymatalabs.com/p/elviscjn-cjn-antigravity-context-viewer/) — Monitoring & Analytics
 - [future-agi/future-agi](https://observability.kymatalabs.com/p/future-agi-future-agi/) — Tracing & Spans
 - [parseablehq/parseable](https://observability.kymatalabs.com/p/parseablehq-parseable/) — Agent Observability
-- [Cygnux-Labs/Tracekit](https://observability.kymatalabs.com/p/cygnux-labs-tracekit/) — Agent Observability
+- [oriliz/agent-crop](https://observability.kymatalabs.com/p/oriliz-agent-crop/) — Agent Observability
 - [data-infra/cube-studio](https://observability.kymatalabs.com/p/data-infra-cube-studio/) — LLMOps Platforms
 - [chirpz-ai/pandaprobe](https://observability.kymatalabs.com/p/chirpz-ai-pandaprobe/) — Agent Observability
 - [traceroot-ai/traceroot](https://observability.kymatalabs.com/p/traceroot-ai-traceroot/) — Agent Observability
+- [Cygnux-Labs/Tracekit](https://observability.kymatalabs.com/p/cygnux-labs-tracekit/) — Agent Observability
 - [ThinkWatchProject/ThinkWatch-Lite](https://observability.kymatalabs.com/p/thinkwatchproject-thinkwatch-lite/) — Agent Observability
 - [jackulau/coding.sh](https://observability.kymatalabs.com/p/jackulau-coding-sh/) — Agent Observability
 - [jwuthri-cloud/Tracely-ai](https://observability.kymatalabs.com/p/jwuthri-cloud-tracely-ai/) — Tracing & Spans
 - [Entelligence-AI/agentplay](https://observability.kymatalabs.com/p/entelligence-ai-agentplay/) — Agent Observability
 - [JudgmentLabs/judgeval](https://observability.kymatalabs.com/p/judgmentlabs-judgeval/) — Online Evaluation
-- [oriliz/agent-crop](https://observability.kymatalabs.com/p/oriliz-agent-crop/) — Agent Observability
 - [pezzolabs/pezzo](https://observability.kymatalabs.com/p/pezzolabs-pezzo/) — Monitoring & Analytics
 - [Abilityai/trinity](https://observability.kymatalabs.com/p/abilityai-trinity/) — Agent Observability
 - [eunomia-bpf/agentsight](https://observability.kymatalabs.com/p/eunomia-bpf-agentsight/) — LLMOps Platforms
 - [calmrocks/ai-engineer-notebooks](https://observability.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/) — Online Evaluation
 - [ThinkWatchProject/ThinkWatch](https://observability.kymatalabs.com/p/thinkwatchproject-thinkwatch/) — Monitoring & Analytics
-- [comet-ml/opik-openclaw](https://observability.kymatalabs.com/p/comet-ml-opik-openclaw/) — Tracing & Spans
 - [oxbshw/watch-skill](https://observability.kymatalabs.com/p/oxbshw-watch-skill/) — Agent Observability
 - [Waikato/moa](https://observability.kymatalabs.com/p/waikato-moa/) — Drift & ML Monitoring
+- [evidentlyai/evidently](https://observability.kymatalabs.com/p/evidentlyai-evidently/) — Drift & ML Monitoring
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
