@@ -482,6 +482,29 @@
         }
       ],
       "evidence_sha256": "736da3d1515218035a465fcf0e716d8383a5f3039fcb5b7997ea282b25396f00"
+    },
+    {
+      "slug": "maikolsiragusaa-metrora",
+      "entity": "maikolsiragusaa/metrora",
+      "canonical_url": "https://observability.kymatalabs.com/p/maikolsiragusaa-metrora/",
+      "repository": "https://github.com/maikolsiragusaa/metrora",
+      "summary": "Publisher description of maikolsiragusaa/metrora: Local-first control center for AI-assisted development, observe usage and cost, compare models, code with OpenCode, and understand capacity. The saved 2026-12-15 catalog classified it under Monitoring & Analytics.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Monitoring & Analytics work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-15T08:46:44.954869+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "6eabd256216861a74ed8c3f088322575e2e44e0b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/maikolsiragusaa/metrora/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8b5bae6d7d33ce4ee5871c49470c104aeef30cb94d0272adb560d81c93124f8f",
+          "blob_sha": "e68307835f364d6f6c8ab1cd274e4e3df21af1a9"
+        }
+      ],
+      "evidence_sha256": "8b5bae6d7d33ce4ee5871c49470c104aeef30cb94d0272adb560d81c93124f8f"
     }
   ],
   "retirements": [],
