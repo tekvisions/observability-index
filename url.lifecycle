@@ -528,6 +528,29 @@
         }
       ],
       "evidence_sha256": "9e868aab3111432a12a06b8a34a9ba06cebdf96cb64f9e1285acf47b37cc7045"
+    },
+    {
+      "slug": "dynatrace-obslab-llm-observability",
+      "entity": "Dynatrace/obslab-llm-observability",
+      "canonical_url": "https://observability.kymatalabs.com/p/dynatrace-obslab-llm-observability/",
+      "repository": "https://github.com/Dynatrace/obslab-llm-observability",
+      "summary": "Publisher description of Dynatrace/obslab-llm-observability: Search for a holiday and get destination advice from an LLM. Observability by Dynatrace. The saved 2026-12-17 catalog classified it under LLMOps Platforms.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for LLMOps Platforms work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T17:15:49.657791+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "beac8b3781da49c74951513591778b40411615a3",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Dynatrace/obslab-llm-observability/blob/amazon-bedrock/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2db4c5a925685ee4493e4fae77c0e198090013f384c874a4482499fd591f30e2",
+          "blob_sha": "1da733b9df8397e12accbbde36e616461e120232"
+        }
+      ],
+      "evidence_sha256": "2db4c5a925685ee4493e4fae77c0e198090013f384c874a4482499fd591f30e2"
     }
   ],
   "retirements": [],
