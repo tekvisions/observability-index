@@ -551,6 +551,29 @@
         }
       ],
       "evidence_sha256": "2db4c5a925685ee4493e4fae77c0e198090013f384c874a4482499fd591f30e2"
+    },
+    {
+      "slug": "fiddler-labs-fiddler-examples",
+      "entity": "fiddler-labs/fiddler-examples",
+      "canonical_url": "https://observability.kymatalabs.com/p/fiddler-labs-fiddler-examples/",
+      "repository": "https://github.com/fiddler-labs/fiddler-examples",
+      "summary": "The saved 2026-12-18 catalog classified fiddler-labs/fiddler-examples under Monitoring & Analytics; the publisher left the repository description blank, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Monitoring & Analytics work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-18T16:50:57.897948+00:00",
+      "reviewed_on": "2026-12-19",
+      "last_successful_source_commit": "fd781e72d61ccc51ddfd84a48ae937b8400e5c70",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-19 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/fiddler-labs/fiddler-examples/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4a4036a648cba2c28630013fc9a778c11fff513cd82e011d36f0f9d8c20366ef",
+          "blob_sha": "0119d506e8f733942c92288901ff3a830ce46afd"
+        }
+      ],
+      "evidence_sha256": "4a4036a648cba2c28630013fc9a778c11fff513cd82e011d36f0f9d8c20366ef"
     }
   ],
   "retirements": [],
