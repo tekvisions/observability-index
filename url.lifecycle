@@ -574,6 +574,74 @@
         }
       ],
       "evidence_sha256": "4a4036a648cba2c28630013fc9a778c11fff513cd82e011d36f0f9d8c20366ef"
+    },
+    {
+      "slug": "langchain-tracer-axon",
+      "entity": "langchain-tracer/Axon",
+      "canonical_url": "https://observability.kymatalabs.com/p/langchain-tracer-axon/",
+      "repository": "https://github.com/langchain-tracer/Axon",
+      "summary": "Publisher description of langchain-tracer/Axon: OpenTelemetry-native LLM observability CLI. Point any OTEL exporter at it and watch your LLM/agent traces in real time. The saved 2026-12-22 catalog classified it under Tracing & Spans.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Tracing & Spans work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-22T18:02:51.985827+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "ec3b625941a01b6ed06b235152d51e1308126d5c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/langchain-tracer/Axon/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "d735ddc180344eb5e75bf512ba4ea30522426dd94099b06f1c12bc307d45a1ec",
+          "blob_sha": "2e67b90ddcd5174818d19c12837a977f2512a437"
+        }
+      ],
+      "evidence_sha256": "d735ddc180344eb5e75bf512ba4ea30522426dd94099b06f1c12bc307d45a1ec"
+    },
+    {
+      "slug": "parea-ai-parea-sdk-py",
+      "entity": "parea-ai/parea-sdk-py",
+      "canonical_url": "https://observability.kymatalabs.com/p/parea-ai-parea-sdk-py/",
+      "repository": "https://github.com/parea-ai/parea-sdk-py",
+      "summary": "Publisher description of parea-ai/parea-sdk-py: Python SDK for experimenting, testing, evaluating & monitoring LLM-powered applications - Parea AI (YC S23). The saved 2026-12-22 catalog classified it under Online Evaluation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Online Evaluation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-22T18:02:51.985827+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "ec3b625941a01b6ed06b235152d51e1308126d5c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/parea-ai/parea-sdk-py/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f4389df1218636763da9906ed85258425679128e4c29fc9350a1898d5c0f5624",
+          "blob_sha": "b75c817fbe09a24b77ffb39b7ace53644085275c"
+        }
+      ],
+      "evidence_sha256": "f4389df1218636763da9906ed85258425679128e4c29fc9350a1898d5c0f5624"
+    },
+    {
+      "slug": "open-bias-open-bias",
+      "entity": "open-bias/open-bias",
+      "canonical_url": "https://observability.kymatalabs.com/p/open-bias-open-bias/",
+      "repository": "https://github.com/open-bias/open-bias",
+      "summary": "The saved 2026-12-22 catalog classified open-bias/open-bias under Online Evaluation and recorded the publisher description: Open Source policy enforcement proxy: Make your agents follow rules. The publisher repository returned HTTP 404 on the GitHub API during the 2026-12-24 check; that does not establish whether it was deleted, renamed without a redirect or made private.",
+      "selection_context": "Use this dated reference to trace the previously indexed project and its historical catalog classification; choose a currently available alternative from the ranked catalog.",
+      "limitations": "The publisher source is currently unavailable, so this reference relies on an archived copy of its page from September 2026. Current documentation, installation, licensing and maintenance could not be verified. No current rank or momentum score is assigned, and no runtime test or benchmark is claimed.",
+      "last_catalog_snapshot": "2026-12-22T18:02:51.985827+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "ec3b625941a01b6ed06b235152d51e1308126d5c",
+      "decision": "Preserve the existing published URL as a dated historical reference while the publisher source is unavailable.",
+      "upstream_status": "publisher source unavailable (HTTP 404) on the 2026-12-24 automated check; archived copy used",
+      "primary_sources": [
+        {
+          "url": "https://web.archive.org/web/20260901192936/https://github.com/open-bias/open-bias/",
+          "title": "Archived publisher page (Wayback Machine capture 2026-09-01)",
+          "evidence_sha256": "9046368aa00ac9fc154b117e5a175000e73253202a2926567beb676e3f243bc6"
+        }
+      ],
+      "evidence_sha256": "9046368aa00ac9fc154b117e5a175000e73253202a2926567beb676e3f243bc6"
     }
   ],
   "retirements": [],
