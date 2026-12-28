@@ -665,6 +665,52 @@
         }
       ],
       "evidence_sha256": "7be85653caae2743d60ba7563e9779af981b18b1954c90ce94eb9038a4376cc1"
+    },
+    {
+      "slug": "frckeepit-llm-production-toolkit",
+      "entity": "frckeepit/llm-production-toolkit",
+      "canonical_url": "https://observability.kymatalabs.com/p/frckeepit-llm-production-toolkit/",
+      "repository": "https://github.com/frckeepit/llm-production-toolkit",
+      "summary": "Publisher description of frckeepit/llm-production-toolkit: Production-ready toolkit for evaluating, monitoring, and ensuring safety of LLM deployments. Hallucination detection, bias evaluation, feedback loops, and production readiness assessment. The saved 2026-12-27 catalog classified it under Online Evaluation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Online Evaluation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-27T17:26:50.478269+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "4a5ab3971915b39b4fe6da4cc69976271740b340",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/frckeepit/llm-production-toolkit/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "970a38b6e1d6ffc165c3892545cc59f18e3c7a5d6e2d33219e0568da7fd5495c",
+          "blob_sha": "a14be0ddd1ba290edbb313f58ef70aeb5b986873"
+        }
+      ],
+      "evidence_sha256": "970a38b6e1d6ffc165c3892545cc59f18e3c7a5d6e2d33219e0568da7fd5495c"
+    },
+    {
+      "slug": "zizka-ai-sl-zizkadb",
+      "entity": "ZIZKA-AI-SL/ZizkaDB",
+      "canonical_url": "https://observability.kymatalabs.com/p/zizka-ai-sl-zizkadb/",
+      "repository": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+      "summary": "Publisher description of ZIZKA-AI-SL/ZizkaDB: Compliance database for AI agents in regulated industries. Every decision linked to its cause, checksummed and hash-chained, so your auditor can check no record was changed. Supports EU AI Act, DORA and GDPR record-keeping. MCP, Python & TypeScript SDKs. Self-host, EU cloud or your VPC. The saved 2026-12-27 catalog classified it under LLMOps Platforms.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for LLMOps Platforms work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-27T17:26:50.478269+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "4a5ab3971915b39b4fe6da4cc69976271740b340",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1e56347560449a35c0eedafcf3d184f2926ba25516da12436e3043fb37cee618",
+          "blob_sha": "74f1be5de134c6ff9b249ba3667d03a4e1c44cf6"
+        }
+      ],
+      "evidence_sha256": "1e56347560449a35c0eedafcf3d184f2926ba25516da12436e3043fb37cee618"
     }
   ],
   "retirements": [],
