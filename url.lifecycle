@@ -711,6 +711,29 @@
         }
       ],
       "evidence_sha256": "1e56347560449a35c0eedafcf3d184f2926ba25516da12436e3043fb37cee618"
+    },
+    {
+      "slug": "splunk-token-meter",
+      "entity": "splunk/token-meter",
+      "canonical_url": "https://observability.kymatalabs.com/p/splunk-token-meter/",
+      "repository": "https://github.com/splunk/token-meter",
+      "summary": "Publisher description of splunk/token-meter: Open-source, local-first AI coding agent usage and cost dashboard for Claude Code, Codex, Cursor, OpenCode, Grok, Kiro, and Pi. The saved 2026-12-29 catalog classified it under Agent Observability.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Observability work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-29T18:57:02.546395+00:00",
+      "reviewed_on": "2026-12-30",
+      "last_successful_source_commit": "7b657021af22c5355d57f09fd4ebb65fe571fd2d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/splunk/token-meter/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "0c04189782a7382edaf56c40ea56d4106febe2f07094cb3bb25e79ee7ddcab9f",
+          "blob_sha": "d74ad86bf6a9161b6e12b9f84bd659a91d978b75"
+        }
+      ],
+      "evidence_sha256": "0c04189782a7382edaf56c40ea56d4106febe2f07094cb3bb25e79ee7ddcab9f"
     }
   ],
   "retirements": [],
