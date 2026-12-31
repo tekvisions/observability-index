@@ -2,8 +2,8 @@
 
 > The Observability Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-30T18:33:55.790013+00:00
-Current catalog records: 162
+Snapshot collected: 2026-12-31T18:53:37.772685+00:00
+Current catalog records: 163
 
 ## Sources and interpretation
 
@@ -26,21 +26,21 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [comet-ml/opik](https://observability.kymatalabs.com/p/comet-ml-opik/) — Tracing & Spans
 - [rocketride-org/rocketride-server](https://observability.kymatalabs.com/p/rocketride-org-rocketride-server/) — LLMOps Platforms
 - [Arize-ai/phoenix](https://observability.kymatalabs.com/p/arize-ai-phoenix/) — Online Evaluation
-- [MakazhanAlpamys/Soup](https://observability.kymatalabs.com/p/makazhanalpamys-soup/) — LLMOps Platforms
 - [FailproofAI/failproofai](https://observability.kymatalabs.com/p/failproofai-failproofai/) — Agent Observability
+- [MakazhanAlpamys/Soup](https://observability.kymatalabs.com/p/makazhanalpamys-soup/) — LLMOps Platforms
 - [future-agi/future-agi](https://observability.kymatalabs.com/p/future-agi-future-agi/) — Tracing & Spans
 - [traceloop/openllmetry](https://observability.kymatalabs.com/p/traceloop-openllmetry/) — Tracing & Spans
 - [builderz-labs/mission-control](https://observability.kymatalabs.com/p/builderz-labs-mission-control/) — Agent Observability
-- [alexeyw/lot-map](https://observability.kymatalabs.com/p/alexeyw-lot-map/) — Agent Observability
 - [ashokworks99/lunary-llm](https://observability.kymatalabs.com/p/ashokworks99-lunary-llm/) — Tracing & Spans
 - [julia-cox/openllmetry](https://observability.kymatalabs.com/p/julia-cox-openllmetry/) — Tracing & Spans
 - [Deploynet2003/agentops](https://observability.kymatalabs.com/p/deploynet2003-agentops/) — Agent Observability
 - [Helicone/helicone](https://observability.kymatalabs.com/p/helicone-helicone/) — Online Evaluation
 - [langwatch/langwatch](https://observability.kymatalabs.com/p/langwatch-langwatch/) — Agent Observability
 - [Agenta-AI/agenta](https://observability.kymatalabs.com/p/agenta-ai-agenta/) — Agent Observability
-- [latitude-dev/latitude-llm](https://observability.kymatalabs.com/p/latitude-dev-latitude-llm/) — Agent Observability
 - [pydantic/logfire](https://observability.kymatalabs.com/p/pydantic-logfire/) — Agent Observability
 - [elvisc06/antigravity-context-viewer](https://observability.kymatalabs.com/p/elvisc06-antigravity-context-viewer/) — Monitoring & Analytics
+- [alexeyw/lot-map](https://observability.kymatalabs.com/p/alexeyw-lot-map/) — Agent Observability
+- [latitude-dev/latitude-llm](https://observability.kymatalabs.com/p/latitude-dev-latitude-llm/) — Agent Observability
 - [truera/trulens](https://observability.kymatalabs.com/p/truera-trulens/) — Agent Observability
 - [lmnr-ai/lmnr](https://observability.kymatalabs.com/p/lmnr-ai-lmnr/) — Agent Observability
 - [liaohch3/claude-tap](https://observability.kymatalabs.com/p/liaohch3-claude-tap/) — Agent Observability
@@ -48,8 +48,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [yuhuan-dev/antigravity-usage-monitor](https://observability.kymatalabs.com/p/yuhuan-dev-antigravity-usage-monitor/) — Agent Observability
 - [data-infra/cube-studio](https://observability.kymatalabs.com/p/data-infra-cube-studio/) — LLMOps Platforms
 - [parseablehq/parseable](https://observability.kymatalabs.com/p/parseablehq-parseable/) — Agent Observability
-- [chirpz-ai/pandaprobe](https://observability.kymatalabs.com/p/chirpz-ai-pandaprobe/) — Agent Observability
 - [traceroot-ai/traceroot](https://observability.kymatalabs.com/p/traceroot-ai-traceroot/) — Agent Observability
+- [chirpz-ai/pandaprobe](https://observability.kymatalabs.com/p/chirpz-ai-pandaprobe/) — Agent Observability
 - [Cygnux-Labs/Tracekit](https://observability.kymatalabs.com/p/cygnux-labs-tracekit/) — Agent Observability
 - [jwuthri-cloud/Tracely-ai](https://observability.kymatalabs.com/p/jwuthri-cloud-tracely-ai/) — Tracing & Spans
 - [Jwuthri/Tracely-ai](https://observability.kymatalabs.com/p/jwuthri-tracely-ai/) — Agent Observability
@@ -59,9 +59,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [oriliz/agent-crop](https://observability.kymatalabs.com/p/oriliz-agent-crop/) — Agent Observability
 - [cvs-health/uqlm](https://observability.kymatalabs.com/p/cvs-health-uqlm/) — Online Evaluation
 - [beizhu-1209/AIHelms](https://observability.kymatalabs.com/p/beizhu-1209-aihelms/) — Monitoring & Analytics
-- [eunomia-bpf/agentsight](https://observability.kymatalabs.com/p/eunomia-bpf-agentsight/) — Agent Observability
+- [eunomia-bpf/agentsight](https://observability.kymatalabs.com/p/eunomia-bpf-agentsight/) — LLMOps Platforms
 - [ThinkWatchProject/ThinkWatch](https://observability.kymatalabs.com/p/thinkwatchproject-thinkwatch/) — Monitoring & Analytics
-- [Entelligence-AI/agentplay](https://observability.kymatalabs.com/p/entelligence-ai-agentplay/) — Agent Observability
+- [oxbshw/watch-skill](https://observability.kymatalabs.com/p/oxbshw-watch-skill/) — Agent Observability
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
